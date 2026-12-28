@@ -1,4 +1,4 @@
-{{-- Pied de page de la refonte : mêmes liens que l'ancien (layouts/site), sans la voiture 3D donc sans sa mention de licence --}}
+{{-- Pied de page de la refonte : mêmes liens que l'ancien (layouts/site) --}}
 <footer class="pied">
 <div class="pied-haut">
 <div><a href="{{ route('home') }}" class="logo" aria-label="{{ __('accueil3d.accueil_logo') }}">@include('accueil3d.icones.marque')@include('accueil3d.icones.nom')</a>

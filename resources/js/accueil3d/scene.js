@@ -701,6 +701,15 @@ async function demarrer() {
   const cFond = new THREE.Color(), cCouloir = new THREE.Color(), vA = new THREE.Vector3(), vB = new THREE.Vector3(), vC = new THREE.Vector3(), haut3 = new THREE.Vector3(0, 1, 0);
   function pop(o, v) { o.visible = v > 0.004; o.scale.setScalar(Math.max(0.001, v)); }
   let zRoue = 0, tour = 0, pair = 0;
+  // Fin de page : le logo remonte et rétrécit pour rester entre l'en-tête et le titre, quelle que soit la hauteur du texte
+  const hautLogo = YF + 64 * U, basLogo = Math.min(...lettres.map(m => m.userData.c.y + m.geometry.boundingBox.min.y)), texteFin = final.firstElementChild;
+  function degagerLogo() {
+    const decalage = S.haut * H; camera.clearViewOffset(); camera.updateMatrixWorld();
+    const ecran = y => (1 - vC.set(0, y, ZF).project(camera).y) / 2 * H, a = ecran(hautLogo), b = ecran(basLogo);
+    const bas = Math.min(b - decalage, texteFin.getBoundingClientRect().top - 36), plafond = Math.min(a - decalage, entete.offsetHeight + 12);
+    const z = clamp((bas - plafond) / (b - a), 0.3, 1);
+    camera.setViewOffset(W, H, (W - W / z) / 2, b - bas / z, W / z, H / z); camera.updateMatrixWorld();
+  }
   function image(dt, force) {
     const now = performance.now() / 1000, t = pos.t;
     tl.time(t); animerTitres(t); suivreListes(t);
@@ -730,6 +739,7 @@ async function demarrer() {
     if (haute) camera.position.y = Math.max(0.8, camera.position.y);
     camera.lookAt(vB); camera.rotateZ(S.roulis);
     camera.setViewOffset(W, H, portrait ? 0 : -S.cote * W, S.haut * H, W, H); camera.updateMatrixWorld();
+    if (t > 11.601) degagerLogo();
     const recul = Math.hypot(S.ox, S.oy, S.oz) * f, plonge = t > q(0, 0.6) && t < 1;
     if (A.rail > 0.5) { scene.fog.near = 34; scene.fog.far = 120; } else if (ville) { scene.fog.near = 24; scene.fog.far = 96; } else if (haute) { scene.fog.near = recul + 16; scene.fog.far = recul + 95; } else { scene.fog.near = plonge ? 14 : recul + 12; scene.fog.far = plonge ? 46 : recul + 46; }
     plateau.position.copy(A.rail > 0.5 ? camera.position : vB);

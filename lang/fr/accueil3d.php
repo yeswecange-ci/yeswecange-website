@@ -134,6 +134,8 @@ return [
         ],
     ],
 
+    // Affiché dans les mentions légales
+    'credits' => 'Crédits',
     'voiture' => 'Voiture 3D : Car Concept, Eric Chadwick et DGG,',
     'voiture_modifiee' => 'modifiée.',
 
