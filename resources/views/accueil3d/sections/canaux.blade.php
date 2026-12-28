@@ -3,7 +3,7 @@
 <h2>{{ $textes['home.chatbots.title'] }}</h2>
 <ul class="etapes">
 @foreach ($canaux as $canal)
-<li><h3>{{ $canal['titre'] }}</h3><p>{{ $canal['texte'] }}</p></li>
+<li @if ($canal['icone']) data-icone="{{ $canal['icone'] }}" @endif><h3>{{ $canal['titre'] }}</h3><p>{{ $canal['texte'] }}</p></li>
 @endforeach
 </ul>
 </div></div></section>

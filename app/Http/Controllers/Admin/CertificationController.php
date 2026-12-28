@@ -7,6 +7,7 @@ use App\Models\Certification;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Validation\Rule;
 use Illuminate\View\View;
 
 class CertificationController extends Controller
@@ -31,6 +32,9 @@ class CertificationController extends Controller
             'name_en' => ['required', 'string', 'max:160'],
             'issuer_fr' => ['required', 'string', 'max:160'],
             'issuer_en' => ['required', 'string', 'max:160'],
+            'description_fr' => ['nullable', 'string', 'max:200'],
+            'description_en' => ['nullable', 'string', 'max:200'],
+            'icone' => ['nullable', Rule::in(array_keys(Certification::ICONES))],
             'logo' => ['required', 'image', 'max:2048'],
         ]);
 
@@ -55,6 +59,9 @@ class CertificationController extends Controller
             'name_en' => ['required', 'string', 'max:160'],
             'issuer_fr' => ['required', 'string', 'max:160'],
             'issuer_en' => ['required', 'string', 'max:160'],
+            'description_fr' => ['nullable', 'string', 'max:200'],
+            'description_en' => ['nullable', 'string', 'max:200'],
+            'icone' => ['nullable', Rule::in(array_keys(Certification::ICONES))],
             'logo' => ['nullable', 'image', 'max:2048'],
         ]);
 

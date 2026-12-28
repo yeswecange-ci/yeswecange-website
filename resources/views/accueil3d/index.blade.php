@@ -63,7 +63,7 @@
 @include('accueil3d.sections.fin')
 </main>
 {{-- Images propres au décor 3D : à ne pas relier aux photos de services --}}
-<div hidden><img data-tex="decor-campagne" src="{{ asset('images/accueil3d/campagne.webp') }}" alt=""><img data-tex="decor-client" src="{{ asset('images/accueil3d/repondre.webp') }}" alt=""></div>
+<div hidden>@foreach ($decor as $cle => $image)<img data-tex="decor-{{ $cle }}" src="{{ $image }}" alt="">@endforeach</div>
 @include('partials.cookie-banner')
 </body>
 </html>

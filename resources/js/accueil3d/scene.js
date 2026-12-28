@@ -40,7 +40,7 @@ const BLANC = '#FFFFFF', BLEU = '#569AC9', ENCRE = '#0B2B40', NUIT = '#071D2C', 
 // Profondeur de chaque décor : la ville est d'un seul tenant, de l'avenue des services jusqu'à la boutique
 // La page est la seule source : ajouter un <li> ajoute un écran, un portique, un nombre ou une médaille
 const lis = s => $$(s + ' .etapes > li'), titreDe = li => li.dataset.titre || li.querySelector('h3').textContent.trim();
-const LI = { services: lis('#services'), methode: lis('#methode'), chiffres: lis('#chiffres'), certifications: lis('#certifications') };
+const LI = { services: lis('#services'), methode: lis('#methode'), canaux: lis('#canaux'), chiffres: lis('#chiffres'), certifications: lis('#certifications') };
 const NS = LI.services.length, NM = LI.methode.length, NB = LI.chiffres.length, NK = LI.certifications.length;
 const ZP = -60, ZA = -110, ECART = 17, PORTIQUE = 21, portiqueZ = k => ZA - 30 - NS * ECART - 26 - k * PORTIQUE;
 const ZC = portiqueZ(NM - 1) - 37, ZI = ZC - 130, ZV = ZI - 80, ZR = ZV - 80, ZM = ZR - 200, ZT = ZM - 140, ZF = ZT - 300, YF = 0;
@@ -536,7 +536,8 @@ async function demarrer() {
 
   // ---------- Six canaux : un manège de symboles en volume ----------
   const manege = new THREE.Group(); manege.position.z = ZI; scene.add(manege);
-  const canaux = [iWhatsapp, iWeb, iMessenger, iAppel, iData, iJeu].map((svg, k) => { const g = new THREE.Group(); piece(g, icone3D(svg, 5.4, 4.5), new THREE.MeshStandardMaterial({ color: MAT, roughness: 0.16, metalness: 0.05 })); manege.add(g); return g; });
+  const SYMBOLES = { whatsapp: iWhatsapp, web: iWeb, messenger: iMessenger, appel: iAppel, data: iData, jeu: iJeu };
+  const canaux = LI.canaux.map((li, k) => { const svg = SYMBOLES[li.dataset.icone] || Object.values(SYMBOLES)[k], g = new THREE.Group(); piece(g, icone3D(svg, 5.4, 4.5), new THREE.MeshStandardMaterial({ color: MAT, roughness: 0.16, metalness: 0.05 })); manege.add(g); return g; });
   const cActif = new THREE.Color(MAT), cRepos = new THREE.Color('#A9C7DB');
 
   // Podium lumineux : il porte les symboles, puis les médailles

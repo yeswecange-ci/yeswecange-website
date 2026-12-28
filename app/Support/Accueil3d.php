@@ -6,12 +6,14 @@ use App\Models\Article;
 use App\Models\Certification;
 use App\Models\ChatbotChannel;
 use App\Models\CompanyValue;
+use App\Models\DecorImage;
 use App\Models\OfficeLocation;
 use App\Models\PortfolioItem;
 use App\Models\Service;
 use App\Models\SiteText;
 use App\Models\Stat;
 use App\Models\Testimonial;
+use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Str;
 
@@ -42,9 +44,6 @@ class Accueil3d
         'formation' => 'formation',
     ];
 
-    /** Certifications dont la scène possède le logo ; les autres affichent un sigle. */
-    private const ICONES = ['facebook', 'google', 'tiktok', 'instagram', 'linkedin', 'youtube'];
-
     /** Icône de remplacement quand l'image d'une réalisation est absente du disque. */
     private const ICONES_CATEGORIES = [
         'chatbots' => 'whatsapp',
@@ -69,18 +68,20 @@ class Accueil3d
         }
 
         [$agences, $presences] = self::agences();
+        self::chargerTextesModifies();
 
         return [
             'textes' => self::textes(),
             'services' => $services->map(self::service(...)),
             'canaux' => $canaux->map(fn (ChatbotChannel $canal) => [
                 'titre' => $canal->localized('label'),
-                'texte' => self::texteFourni('canaux', $canal->label_fr),
+                'texte' => self::phrase($canal, 'canaux', $canal->label_fr),
+                'icone' => $canal->icone,
             ]),
             'chiffres' => $chiffres->map(fn (Stat $stat) => [
                 'nombre' => $stat->value,
                 'titre' => $stat->value.' '.$stat->localized('label'),
-                'texte' => self::texteFourni('chiffres', $stat->label_fr),
+                'texte' => self::phrase($stat, 'chiffres', $stat->label_fr),
             ]),
             'certifications' => $certifications->map(self::certification(...)),
             'agences' => $agences,
@@ -102,6 +103,7 @@ class Accueil3d
                 'image' => self::image($article->cover_image),
             ]),
             'faq' => self::faq(),
+            'decor' => self::decor(),
         ];
     }
 
@@ -130,6 +132,7 @@ class Accueil3d
         return [
             'id' => 'service-'.$service->id,
             'titre' => $service->localized('title'),
+            'titre_court' => $service->getAttribute('titre_court_'.app()->getLocale()),
             'texte' => $service->localized('description'),
             'image' => $image ?? ($photo ? asset("images/accueil3d/{$photo}.webp") : null),
             'alt' => $image || ! $photo ? '' : __('accueil3d.photos.'.$photo),
@@ -142,12 +145,13 @@ class Accueil3d
     private static function certification(Certification $certification): array
     {
         $nom = Str::slug($certification->name_fr);
-        $icone = collect(self::ICONES)->first(fn (string $icone) => str_contains($nom, $icone));
+        $reconnue = collect(Certification::ICONES)->keys()->first(fn (string $icone) => str_contains($nom, $icone));
+        $sigle = trim(str_ireplace('certification', '', $certification->name_fr));
 
         return [
             'titre' => $certification->localized('name'),
-            'icone' => $icone ?? Str::limit(trim(str_ireplace('certification', '', $certification->name_fr)), 5, ''),
-            'texte' => self::texteFourni('certifications', $icone ?? trim(str_ireplace('certification', '', $certification->name_fr))),
+            'icone' => $certification->icone ?? $reconnue ?? Str::limit($sigle, 5, ''),
+            'texte' => self::phrase($certification, 'certifications', $reconnue ?? $sigle),
         ];
     }
 
@@ -185,16 +189,37 @@ class Accueil3d
         return $chemin && is_file(public_path('storage/'.$chemin)) ? asset('storage/'.$chemin) : null;
     }
 
-    /** Phrase d'accompagnement rangée dans lang/ : la base n'a pas de champ pour elle. */
-    private static function texteFourni(string $liste, string $nom): ?string
+    /** Phrase d'accompagnement saisie dans l'administration, sinon celle de lang/ quand le nom y est connu. */
+    private static function phrase(Model $ligne, string $liste, string $nom): ?string
     {
         $cle = "accueil3d.{$liste}.".Str::slug($nom);
 
-        return trans()->has($cle) ? __($cle) : null;
+        return $ligne->getAttribute('description_'.app()->getLocale())
+            ?: (trans()->has($cle) ? __($cle) : $ligne->getAttribute('description_fr'));
+    }
+
+    /** Remplace, pour cette requête, les textes de lang/accueil3d.php par ceux modifiés dans l'administration. */
+    private static function chargerTextesModifies(): void
+    {
+        $langue = app()->getLocale();
+        trans()->load('*', 'accueil3d', $langue); // sans ce chargement, addLines() ferait ignorer le fichier
+        trans()->addLines(SiteText::where('group', 'accueil3d')->get()
+            ->mapWithKeys(fn (SiteText $texte) => [$texte->key => $texte->localized('value')])->all(), $langue);
     }
 
     /**
-     * Les questions de l'accueil actuel n'existent qu'en français ; la traduction est dans lang/en.
+     * @return array<string, string>
+     */
+    private static function decor(): array
+    {
+        $envoyees = DecorImage::pluck('image', 'cle');
+
+        return collect(DecorImage::EMPLACEMENTS)
+            ->map(fn (array $emplacement, string $cle) => self::image($envoyees->get($cle)) ?? asset($emplacement[1]))->all();
+    }
+
+    /**
+     * Questions modifiables dans l'administration ; sans elles, celles de l'accueil actuel et leur traduction de lang/en.
      *
      * @return array<int, array{q: string, a: string}>
      */

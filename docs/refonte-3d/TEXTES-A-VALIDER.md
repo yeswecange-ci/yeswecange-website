@@ -1,7 +1,14 @@
 # Accueil 3D : textes à valider avant la mise en ligne
 
 Tout le reste de la page vient de la base ou des textes déjà publiés, mot pour mot.
-Les fichiers à corriger sont `lang/fr/accueil3d.php` et `lang/en/accueil3d.php`.
+Ces textes se corrigent dans l'administration, une fois les migrations passées :
+
+- « Textes — Accueil 3D » : accroche, agence, chatbot et sa conversation, agences, cartes d'expertise, questions fréquentes ;
+- « Canaux chatbot », « Chiffres clés », « Certifications » : la phrase de chaque élément et son symbole ;
+- « Services » : titre, description, photo et titre court de la 3D ;
+- « Décor 3D » : le panneau publicitaire et le portrait du client.
+
+Les petits libellés d'interface restent dans `lang/fr/accueil3d.php` et `lang/en/accueil3d.php`.
 
 ## 1. Descriptions des services (à changer dans l'administration)
 

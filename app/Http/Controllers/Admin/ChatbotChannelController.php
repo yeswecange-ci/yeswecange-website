@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\ChatbotChannel;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Illuminate\Validation\Rule;
 use Illuminate\View\View;
 
 class ChatbotChannelController extends Controller
@@ -57,6 +58,9 @@ class ChatbotChannelController extends Controller
             'order_column' => ['nullable', 'integer'],
             'label_fr' => ['required', 'string', 'max:60'],
             'label_en' => ['required', 'string', 'max:60'],
+            'description_fr' => ['nullable', 'string', 'max:200'],
+            'description_en' => ['nullable', 'string', 'max:200'],
+            'icone' => ['nullable', Rule::in(array_keys(ChatbotChannel::ICONES))],
         ]);
 
         $data['order_column'] = $data['order_column'] ?? 0;

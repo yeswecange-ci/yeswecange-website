@@ -35,6 +35,14 @@ class SiteText extends Model
         'intro' => 'Introduction',
         'perks' => 'Arguments',
         'steps' => 'Étapes',
+        'accroche' => 'Haut de page',
+        'agence' => 'L\'agence',
+        'chatbot' => 'Chatbot',
+        'agences' => 'Agences',
+        'expertises' => 'Nos expertises',
+        'blog' => 'Derniers articles',
+        'faq_titre' => 'Questions fréquentes',
+        'faq' => 'Questions fréquentes',
     ];
 
     protected $fillable = [
@@ -57,6 +65,20 @@ class SiteText extends Model
         $segments = explode('.', $rest);
 
         return $segments[0];
+    }
+
+    /**
+     * Longueur maximale : les textes de l'accueil 3D doivent tenir dans la scène.
+     */
+    public function maxLength(): int
+    {
+        return match (true) {
+            $this->group !== 'accueil3d' => 5000,
+            str_contains($this->key, '.conversation.') => 90,
+            str_ends_with($this->key, '.bouton') => 40,
+            str_ends_with($this->key, 'titre'), str_ends_with($this->key, '.0'), str_ends_with($this->key, '.blog') => 100,
+            default => 600,
+        };
     }
 
     public function sectionLabel(): string

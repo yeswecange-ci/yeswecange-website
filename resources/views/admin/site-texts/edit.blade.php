@@ -1,7 +1,7 @@
 <x-app-layout>
     <x-slot name="header">
         <div class="flex items-center justify-between">
-            <h2 class="font-display text-xl font-bold tracking-[-0.01em] text-ywc-ink">Textes — {{ ucfirst($group) }}</h2>
+            <h2 class="font-display text-xl font-bold tracking-[-0.01em] text-ywc-ink">Textes — {{ $group === 'accueil3d' ? 'Accueil 3D' : ucfirst($group) }}</h2>
             @if ($publicUrl)
                 <a href="{{ $publicUrl }}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 rounded-md border border-ywc-border px-3.5 py-2 text-sm font-semibold text-ywc-text-soft no-underline transition hover:border-ywc-border-blue hover:text-ywc-blue">
                     Voir la page
@@ -35,12 +35,12 @@
                                     <div class="grid gap-4 sm:grid-cols-2">
                                         <div>
                                             <x-input-label :for="'value_fr_'.$text->id" value="Français" />
-                                            <textarea id="value_fr_{{ $text->id }}" name="texts[{{ $text->id }}][value_fr]" rows="{{ $rows }}" required class="mt-1 block w-full rounded-md border-ywc-border text-sm shadow-sm focus:border-ywc-blue focus:ring-ywc-blue">{{ old('texts.'.$text->id.'.value_fr', $text->value_fr) }}</textarea>
+                                            <textarea id="value_fr_{{ $text->id }}" name="texts[{{ $text->id }}][value_fr]" rows="{{ $rows }}" maxlength="{{ $text->maxLength() }}" required class="mt-1 block w-full rounded-md border-ywc-border text-sm shadow-sm focus:border-ywc-blue focus:ring-ywc-blue">{{ old('texts.'.$text->id.'.value_fr', $text->value_fr) }}</textarea>
                                             <x-input-error :messages="$errors->get('texts.'.$text->id.'.value_fr')" class="mt-2" />
                                         </div>
                                         <div>
                                             <x-input-label :for="'value_en_'.$text->id" value="English" />
-                                            <textarea id="value_en_{{ $text->id }}" name="texts[{{ $text->id }}][value_en]" rows="{{ $rows }}" required class="mt-1 block w-full rounded-md border-ywc-border text-sm shadow-sm focus:border-ywc-blue focus:ring-ywc-blue">{{ old('texts.'.$text->id.'.value_en', $text->value_en) }}</textarea>
+                                            <textarea id="value_en_{{ $text->id }}" name="texts[{{ $text->id }}][value_en]" rows="{{ $rows }}" maxlength="{{ $text->maxLength() }}" required class="mt-1 block w-full rounded-md border-ywc-border text-sm shadow-sm focus:border-ywc-blue focus:ring-ywc-blue">{{ old('texts.'.$text->id.'.value_en', $text->value_en) }}</textarea>
                                             <x-input-error :messages="$errors->get('texts.'.$text->id.'.value_en')" class="mt-2" />
                                         </div>
                                     </div>
