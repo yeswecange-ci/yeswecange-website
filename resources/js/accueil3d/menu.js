@@ -1,7 +1,7 @@
 // Menu plein écran du téléphone
 export function initMenu() {
   const entete = document.querySelector('header'), bouton = document.getElementById('menu');
-  const ouvrir = o => { entete.classList.toggle('ouvert', o); bouton.setAttribute('aria-expanded', o); bouton.textContent = o ? bouton.dataset.fermer : bouton.dataset.ouvrir; };
+  const ouvrir = o => { entete.classList.toggle('ouvert', o); bouton.setAttribute('aria-expanded', o); bouton.setAttribute('aria-label', o ? bouton.dataset.fermer : bouton.dataset.ouvrir); };
   bouton.addEventListener('click', e => {
     const o = !entete.classList.contains('ouvert'); ouvrir(o);
     // Au clavier (detail = 0), on entre dans le menu : dans la page, ses liens sont placés avant le bouton

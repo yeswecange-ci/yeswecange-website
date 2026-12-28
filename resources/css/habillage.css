@@ -28,6 +28,12 @@
 .entete nav>a{padding:7px 0}
 .entete nav>a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
 .entete.ouvert{color:#fff;position:fixed;animation:none}.entete.ouvert nav{visibility:visible;opacity:1}
+/* Trois traits, qui se croisent quand le menu est ouvert */
+.entete #menu{display:flex;align-items:center;justify-content:center;width:44px;min-width:44px;margin-right:-8px}
+.traits,.traits::before,.traits::after{display:block;width:28px;height:3px;border-radius:3px;background:currentColor;transition:transform .25s,background-color .2s}
+.traits::before,.traits::after{content:""}.traits::before{transform:translateY(-9px)}.traits::after{transform:translateY(6px)}
+.ouvert .traits{background:transparent}.ouvert .traits::before,.ouvert .traits::after{background:#fff}
+.ouvert .traits::before{transform:rotate(45deg)}.ouvert .traits::after{transform:translateY(-3px) rotate(-45deg)}
 .reseaux-menu{margin-top:22px}
 .reseaux{display:flex;gap:8px}
 .reseaux a{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:#fff;color:var(--encre);transition:transform .25s cubic-bezier(.3,1.8,.5,1)}
@@ -80,3 +86,4 @@ body:has(#main>section:first-of-type.bg-ywc-ink) .entete .fort{background:#fff;c
 .habillage #main [class*="text-[#7c869c]"]{color:#A9C3D4}
 .habillage #main .bg-ywc-border.text-ywc-text-muted{color:var(--encre)}
 .habillage [class*="90deg,#2b4dff"]{background-image:repeating-linear-gradient(90deg,#569AC9 0 6px,transparent 6px 14px)}
+@media(max-width:389px){.entete{gap:0 10px}.entete .nom{display:none}}

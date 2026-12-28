@@ -116,7 +116,7 @@ class Accueil3d
     {
         return SiteText::whereIn('group', ['home', 'services', 'certifications', 'about', 'realisations'])->get()
             ->mapWithKeys(fn (SiteText $texte) => [
-                $texte->key => Str::squish(html_entity_decode(strip_tags(str_replace('<br>', ' ', (string) $texte->localized('value'))), ENT_QUOTES)),
+                $texte->key => self::insecables($texte->key, Str::squish(html_entity_decode(strip_tags(str_replace('<br>', ' ', (string) $texte->localized('value'))), ENT_QUOTES))),
             ]);
     }
 
@@ -198,13 +198,19 @@ class Accueil3d
             ?: (trans()->has($cle) ? __($cle) : $ligne->getAttribute('description_fr'));
     }
 
+    /** Empêche « : » ou « ? » de passer seul à la ligne. Les textes repris dans les balises SEO restent tels quels. */
+    private static function insecables(string $cle, string $texte): string
+    {
+        return Str::contains($cle, ['.seo.', '.faq.']) ? $texte : preg_replace('/ ([:;?!»])/u', "\u{00A0}$1", $texte);
+    }
+
     /** Remplace, pour cette requête, les textes de lang/accueil3d.php par ceux modifiés dans l'administration. */
     private static function chargerTextesModifies(): void
     {
         $langue = app()->getLocale();
         trans()->load('*', 'accueil3d', $langue); // sans ce chargement, addLines() ferait ignorer le fichier
         trans()->addLines(SiteText::where('group', 'accueil3d')->get()
-            ->mapWithKeys(fn (SiteText $texte) => [$texte->key => $texte->localized('value')])->all(), $langue);
+            ->mapWithKeys(fn (SiteText $texte) => [$texte->key => self::insecables($texte->key, (string) $texte->localized('value'))])->all(), $langue);
     }
 
     /**

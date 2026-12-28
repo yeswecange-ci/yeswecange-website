@@ -17,5 +17,5 @@
 <div class="reseaux-menu">@include('accueil3d.reseaux')</div>
 </nav>
 <a href="{{ route('quote') }}" class="fort">{{ __('site.nav.quote') }}</a>
-<button type="button" id="menu" aria-expanded="false" aria-controls="navigation" data-ouvrir="{{ __('site.nav.menu') }}" data-fermer="{{ __('site.nav.close') }}">{{ __('site.nav.menu') }}</button>
+<button type="button" id="menu" aria-expanded="false" aria-controls="navigation" data-ouvrir="{{ __('site.nav.menu') }}" data-fermer="{{ __('site.nav.close') }}" aria-label="{{ __('site.nav.menu') }}"><span class="traits"></span></button>
 </header>
