@@ -36,4 +36,25 @@
         @endif
         <x-input-error :messages="$errors->get('logo')" class="mt-2" />
     </div>
+
+    <div>
+        <x-input-label for="description_fr" value="Phrase de l'accueil 3D (FR, optionnelle)" />
+        <x-text-input id="description_fr" name="description_fr" class="mt-1 block w-full" :value="old('description_fr', $certification?->description_fr)" maxlength="200" />
+        <x-input-error :messages="$errors->get('description_fr')" class="mt-2" />
+    </div>
+    <div>
+        <x-input-label for="description_en" value="Phrase de l'accueil 3D (EN, optionnelle)" />
+        <x-text-input id="description_en" name="description_en" class="mt-1 block w-full" :value="old('description_en', $certification?->description_en)" maxlength="200" />
+        <x-input-error :messages="$errors->get('description_en')" class="mt-2" />
+    </div>
+    <div>
+        <x-input-label for="icone" value="Symbole dans la scène 3D" />
+        <select id="icone" name="icone" class="mt-1 block w-full rounded-md border-ywc-border text-sm shadow-sm focus:border-ywc-blue focus:ring-ywc-blue">
+            <option value="">Automatique, selon le nom</option>
+            @foreach (\App\Models\Certification::ICONES as $valeur => $libelle)
+                <option value="{{ $valeur }}" @selected(old('icone', $certification?->icone) === $valeur)>{{ $libelle }}</option>
+            @endforeach
+        </select>
+        <x-input-error :messages="$errors->get('icone')" class="mt-2" />
+    </div>
 </div>

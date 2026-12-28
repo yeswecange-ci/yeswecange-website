@@ -1,0 +1,433 @@
+SEO de la production, relevé le 2026-12-28. T = titre, D = description (170 caractères), C = canonical, LD = données structurées.
+
+# fr/-a-propos.html lang=fr
+ T: À propos — YesWeCange
+ D: YesWeCange existe pour une seule raison : la ressemblance tue les marques. Nous construisons des identités qui se remarquent, se retiennent et se préfèrent — entre Paris 
+ C: https://yeswecange.com/a-propos robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: On ne vend pas du consensus.On vend la différence.
+ hreflang: fr=https://yeswecange.com/a-propos en=https://yeswecange.com/a-propos x-default=https://yeswecange.com/a-propos
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# fr/-agence-digitale-abidjan.html lang=fr
+ T: Agence Digitale à Abidjan (Cocody) YesWeCange
+ D: Agence digitale basée à Cocody, Abidjan. Stratégie, publicité et data pour entreprises ivoiriennes. Références : Orange CI, Winpart CI. RDV possible.
+ C: https://yeswecange.com/agence-digitale-abidjan robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Agence digitale à Abidjan : votre partenaire de croissance basé à Cocody
+ hreflang: fr=https://yeswecange.com/agence-digitale-abidjan en=https://yeswecange.com/agence-digitale-abidjan x-default=https://yeswecange.com/agence-digitale-abidjan
+ LD: [Organization] [WebSite] [LocalBusiness] [FAQPage]
+
+# fr/-agence-digitale-dakar.html lang=fr
+ T: Agence digitale à Dakar | YesWeCange
+ D: YesWeCange accompagne les entreprises sénégalaises en marketing digital : stratégie digitale entreprise Dakar, pilotée depuis notre bureau d'Abidjan.
+ C: https://yeswecange.com/agence-digitale-dakar robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Agence digitale à Dakar YesWeCange
+ hreflang: fr=https://yeswecange.com/agence-digitale-dakar en=https://yeswecange.com/agence-digitale-dakar x-default=https://yeswecange.com/agence-digitale-dakar
+ LD: [Organization] [WebSite] [Organization] [FAQPage]
+
+# fr/-agence-digitale-kinshasa.html lang=fr
+ T: Agence digitale à Kinshasa | YesWeCange
+ D: YesWeCange accompagne les entreprises de la RDC en marketing digital : stratégie digitale entreprise Kinshasa, tagging analytics et SEO, depuis Abidjan.
+ C: https://yeswecange.com/agence-digitale-kinshasa robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Agence digitale à Kinshasa YesWeCange
+ hreflang: fr=https://yeswecange.com/agence-digitale-kinshasa en=https://yeswecange.com/agence-digitale-kinshasa x-default=https://yeswecange.com/agence-digitale-kinshasa
+ LD: [Organization] [WebSite] [Organization] [FAQPage]
+
+# fr/-blog-image-ia-libre-de-droit-ce-que-dit-la-loi.html lang=fr
+ T: L’image est artificielle. Le risque juridique, lui, est bien réel. — YesWeCange
+ D: Une image générée par IA n’est pas automatiquement libre de droits. Licences, droit d’auteur et obligations de transparence : mieux vaut connaître les règles avant de l’u
+ C: https://yeswecange.com/blog/image-ia-libre-de-droit-ce-que-dit-la-loi robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: L’image est artificielle. Le risque juridique, lui, est bien réel.
+ hreflang: fr=https://yeswecange.com/blog/image-ia-libre-de-droit-ce-que-dit-la-loi en=https://yeswecange.com/blog/image-ia-libre-de-droit-ce-que-dit-la-loi x-default=https://yeswecange.com/blog/image-ia-libre-de-droit-ce-que-dit-la-loi
+ LD: [Organization] [WebSite] [BlogPosting]
+
+# fr/-blog.html lang=fr
+ T: Blog — YesWeCange
+ D: Articles, conseils et actualités de YesWeCange sur la stratégie digitale en Afrique francophone.
+ C: https://yeswecange.com/blog robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Nos conseils & actualités
+ hreflang: fr=https://yeswecange.com/blog en=https://yeswecange.com/blog x-default=https://yeswecange.com/blog
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# fr/-certifications.html lang=fr
+ T: Certifications — YesWeCange
+ D: Les certifications et partenariats qui garantissent la façon dont nous travaillons.
+ C: https://yeswecange.com/certifications robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Une expertisevérifiable.
+ hreflang: fr=https://yeswecange.com/certifications en=https://yeswecange.com/certifications x-default=https://yeswecange.com/certifications
+ LD: [Organization] [WebSite] [SANS @context @@context/@graph graph:CollectionPage+ItemList] [BreadcrumbList]
+
+# fr/-conditions-generales.html lang=fr
+ T: Conditions générales — YesWeCange
+ D: Conditions générales de vente et d'utilisation des prestations YesWeCange.
+ C: https://yeswecange.com/conditions-generales robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Conditions générales
+ hreflang: fr=https://yeswecange.com/conditions-generales en=https://yeswecange.com/conditions-generales x-default=https://yeswecange.com/conditions-generales
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# fr/-contact.html lang=fr
+ T: Discutons de votre projet. — YesWeCange
+ D: Contactez-nous dès maintenant pour un devis gratuit. On vous répond sous 24h.
+ C: https://yeswecange.com/contact robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Discutons de votre projet.
+ hreflang: fr=https://yeswecange.com/contact en=https://yeswecange.com/contact x-default=https://yeswecange.com/contact
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# fr/-devis.html lang=fr
+ T: Obtenez votre audit personnalisé — YesWeCange
+ D: Décrivez votre projet en quelques lignes. Nous revenons vers vous avec une proposition sur-mesure sous 24h.
+ C: https://yeswecange.com/devis robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Obtenez votre audit personnalisé
+ hreflang: fr=https://yeswecange.com/devis en=https://yeswecange.com/devis x-default=https://yeswecange.com/devis
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# fr/-expertise-google-ads-meta-ads-afrique.html lang=fr
+ T: Google Ads Afrique Agence Google & Meta Ads | YesWeCange
+ D: YesWeCange gère vos campagnes Google Ads Afrique et Meta Ads Afrique : publicité digitale Afrique pilotée par la donnée, du budget test au scaling.
+ C: https://yeswecange.com/expertise/google-ads-meta-ads-afrique robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Agence Google Ads & Meta Ads en Afrique
+ hreflang: fr=https://yeswecange.com/expertise/google-ads-meta-ads-afrique en=https://yeswecange.com/expertise/google-ads-meta-ads-afrique x-default=https://yeswecange.com/expertise/google-ads-meta-ads-afrique
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# fr/-expertise-growth-performance-marketing-afrique.html lang=fr
+ T: Agence Growth & Performance Marketing en Afrique | YesWeCange
+ D: Growth marketing orienté résultats pour entreprises en Afrique francophone : acquisition, tests rapides, canaux mobiles et WhatsApp. Audit gratuit.
+ C: https://yeswecange.com/expertise/growth-performance-marketing-afrique robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Growth & Performance Marketing : une croissance mesurable, pas un plan figé
+ hreflang: fr=https://yeswecange.com/expertise/growth-performance-marketing-afrique en=https://yeswecange.com/expertise/growth-performance-marketing-afrique x-default=https://yeswecange.com/expertise/growth-performance-marketing-afrique
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# fr/-expertise-ia-marketing-automatisation.html lang=fr
+ T: Agence IA Marketing & Automatisation en Afrique | YesWeCange
+ D: Marketing automation propulsé par l'IA : qualification de leads, contenu, reporting. Une agence qui applique l'IA à son propre référencement. Audit gratuit.
+ C: https://yeswecange.com/expertise/ia-marketing-automatisation robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: IA Marketing & Automatisation : gagner du temps sans perdre en personnalisation
+ hreflang: fr=https://yeswecange.com/expertise/ia-marketing-automatisation en=https://yeswecange.com/expertise/ia-marketing-automatisation x-default=https://yeswecange.com/expertise/ia-marketing-automatisation
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# fr/-expertise-seo-geo-aeo.html lang=fr
+ T: Agence SEO, GEO & AEO en Afrique Francophone | YesWeCange
+ D: Référencement Google et visibilité dans les IA génératives (ChatGPT, Claude, Perplexity). Audit technique complet et déploiement Schema.org.
+ C: https://yeswecange.com/expertise/seo-geo-aeo robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: SEO, GEO & AEO : être visible sur Google et cité par les IA génératives
+ hreflang: fr=https://yeswecange.com/expertise/seo-geo-aeo en=https://yeswecange.com/expertise/seo-geo-aeo x-default=https://yeswecange.com/expertise/seo-geo-aeo
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# fr/-expertise-tracking-data-ga4-gtm.html lang=fr
+ T: Tracking, Data & GTM Server-Side en Afrique | YesWeCange
+ D: Audit de tagging GTM/GA4, mise en place du tracking server-side : données plus fiables, conformité RGPD. Références : Winpart CI, La Clé des Châteaux.
+ C: https://yeswecange.com/expertise/tracking-data-ga4-gtm robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Tracking & Data : mesurez ce qui se passe vraiment sur votre site
+ hreflang: fr=https://yeswecange.com/expertise/tracking-data-ga4-gtm en=https://yeswecange.com/expertise/tracking-data-ga4-gtm x-default=https://yeswecange.com/expertise/tracking-data-ga4-gtm
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# fr/-expertise-whatsapp-business-api.html lang=fr
+ T: WhatsApp Business API pour Entreprises en Afrique | YesWeCange
+ D: Automatisez votre relation client sur WhatsApp : SAV, prise de commande, notifications. Mise en place de l'API WhatsApp Business en 2 à 4 semaines.
+ C: https://yeswecange.com/expertise/whatsapp-business-api robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: WhatsApp Business API : transformez votre canal de contact préféré en outil de vente
+ hreflang: fr=https://yeswecange.com/expertise/whatsapp-business-api en=https://yeswecange.com/expertise/whatsapp-business-api x-default=https://yeswecange.com/expertise/whatsapp-business-api
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# fr/-faq.html lang=fr
+ T: FAQ — YesWeCange
+ D: Tout ce qu'il faut savoir avant de démarrer un projet avec nous.
+ C: https://yeswecange.com/faq robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Questionsfréquentes
+ hreflang: fr=https://yeswecange.com/faq en=https://yeswecange.com/faq x-default=https://yeswecange.com/faq
+ LD: [Organization] [WebSite] [FAQPage] [BreadcrumbList]
+
+# fr/-mentions-legales.html lang=fr
+ T: Mentions légales — YesWeCange
+ D: Mentions légales du site YesWeCange.
+ C: https://yeswecange.com/mentions-legales robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Mentions légales
+ hreflang: fr=https://yeswecange.com/mentions-legales en=https://yeswecange.com/mentions-legales x-default=https://yeswecange.com/mentions-legales
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# fr/-politique-de-confidentialite.html lang=fr
+ T: Politique de confidentialité — YesWeCange
+ D: Politique de confidentialité et protection des données personnelles (RGPD) de YesWeCange.
+ C: https://yeswecange.com/politique-de-confidentialite robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Politique de confidentialité
+ hreflang: fr=https://yeswecange.com/politique-de-confidentialite en=https://yeswecange.com/politique-de-confidentialite x-default=https://yeswecange.com/politique-de-confidentialite
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# fr/-politique-de-cookies.html lang=fr
+ T: Politique de cookies — YesWeCange
+ D: Politique de cookies du site YesWeCange : types de cookies, finalités et gestion du consentement.
+ C: https://yeswecange.com/politique-de-cookies robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Politique de cookies
+ hreflang: fr=https://yeswecange.com/politique-de-cookies en=https://yeswecange.com/politique-de-cookies x-default=https://yeswecange.com/politique-de-cookies
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# fr/-realisations.html lang=fr
+ T: Réalisations — YesWeCange
+ D: Des marques qui ont choisi de se démarquer. Aperçu de campagnes, plateformes conversationnelles et identités que nous avons déployées — en Europe et en Afrique.
+ C: https://yeswecange.com/realisations robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: On réalise tous vos projets avec passion.
+ hreflang: fr=https://yeswecange.com/realisations en=https://yeswecange.com/realisations x-default=https://yeswecange.com/realisations
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# fr/-secteurs-assurance.html lang=fr
+ T: Marketing digital assurance en Afrique | YesWeCange
+ D: YesWeCange accompagne les assureurs en Afrique francophone : acquisition leads assurance digital et stratégie contenu assurance pour installer la confiance.
+ C: https://yeswecange.com/secteurs/assurance robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Marketing digital pour le secteur de l'assurance en Afrique
+ hreflang: fr=https://yeswecange.com/secteurs/assurance en=https://yeswecange.com/secteurs/assurance x-default=https://yeswecange.com/secteurs/assurance
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# fr/-secteurs-banque.html lang=fr
+ T: Marketing Digital pour le Secteur Bancaire en Afrique | YesWeCange
+ D: Acquisition de clients bancaires en ligne, dans le respect des contraintes réglementaires du secteur. Stratégie digitale sur-mesure pour banques africaines.
+ C: https://yeswecange.com/secteurs/banque robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Marketing digital pour le secteur bancaire : générer des leads qualifiés dans un cadre réglementé
+ hreflang: fr=https://yeswecange.com/secteurs/banque en=https://yeswecange.com/secteurs/banque x-default=https://yeswecange.com/secteurs/banque
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# fr/-secteurs-fintech.html lang=fr
+ T: Marketing Digital pour le Secteur Fintech en Afrique | YesWeCange
+ D: Mobile money, néobanques, paiement digital : stratégies marketing pour capter et rassurer les utilisateurs fintech en Afrique francophone.
+ C: https://yeswecange.com/secteurs/fintech robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Marketing digital pour la fintech : capter des utilisateurs sur un marché encore jeune
+ hreflang: fr=https://yeswecange.com/secteurs/fintech en=https://yeswecange.com/secteurs/fintech x-default=https://yeswecange.com/secteurs/fintech
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# fr/-secteurs-telecom.html lang=fr
+ T: Marketing digital télécom en Afrique | YesWeCange
+ D: YesWeCange accompagne les opérateurs télécom en Afrique : publicité digitale opérateur télécom, SEO produit et acquisition d'abonnés mobile.
+ C: https://yeswecange.com/secteurs/telecom robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Marketing digital pour le secteur télécom en Afrique
+ hreflang: fr=https://yeswecange.com/secteurs/telecom en=https://yeswecange.com/secteurs/telecom x-default=https://yeswecange.com/secteurs/telecom
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# fr/-services.html lang=fr
+ T: Nos Services — Stratégie, Publicité, Data & IA | YesWeCange
+ D: 10 services pour une stratégie digitale complète : growth marketing, publicité, WhatsApp Business, tracking, SEO/IA search... Devis personnalisé.
+ C: https://yeswecange.com/services robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Nos services : une agence 360° pour toute votre stratégie digitale.
+ hreflang: fr=https://yeswecange.com/services en=https://yeswecange.com/services x-default=https://yeswecange.com/services
+ LD: [Organization] [WebSite] [graph:CollectionPage+ItemList] [ItemList] [FAQPage] [BreadcrumbList]
+
+# fr/accueil.html lang=fr
+ T: YesWeCange — Agence Digitale en Afrique Francophone (Abidjan)
+ D: Agence digitale basée à Abidjan : stratégie, publicité, data et IA marketing pour entreprises en Côte d'Ivoire, au Sénégal et en RDC. Audit gratuit.
+ C: https://yeswecange.com robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: YesWeCange, l'agence digitale qui fait grandir votre entreprise en Afrique francophone
+ hreflang: fr=https://yeswecange.com en=https://yeswecange.com x-default=https://yeswecange.com
+ LD: [Organization] [WebSite] [SANS @context @@context/@graph graph:Organization+WebSite+WebPage] [FAQPage]
+
+# en/-a-propos.html lang=en
+ T: À propos — YesWeCange
+ D: YesWeCange exists for one reason: sameness kills brands. We build identities that get noticed, remembered and chosen — between Paris and Abidjan.
+ C: https://yeswecange.com/a-propos robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: We don't sell consensus.We sell difference.
+ hreflang: fr=https://yeswecange.com/a-propos en=https://yeswecange.com/a-propos x-default=https://yeswecange.com/a-propos
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# en/-agence-digitale-abidjan.html lang=en
+ T: Agence Digitale à Abidjan (Cocody) YesWeCange
+ D: Agence digitale basée à Cocody, Abidjan. Stratégie, publicité et data pour entreprises ivoiriennes. Références : Orange CI, Winpart CI. RDV possible.
+ C: https://yeswecange.com/agence-digitale-abidjan robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Agence digitale à Abidjan : votre partenaire de croissance basé à Cocody
+ hreflang: fr=https://yeswecange.com/agence-digitale-abidjan en=https://yeswecange.com/agence-digitale-abidjan x-default=https://yeswecange.com/agence-digitale-abidjan
+ LD: [Organization] [WebSite] [LocalBusiness] [FAQPage]
+
+# en/-agence-digitale-dakar.html lang=en
+ T: Agence digitale à Dakar | YesWeCange
+ D: YesWeCange accompagne les entreprises sénégalaises en marketing digital : stratégie digitale entreprise Dakar, pilotée depuis notre bureau d'Abidjan.
+ C: https://yeswecange.com/agence-digitale-dakar robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Agence digitale à Dakar YesWeCange
+ hreflang: fr=https://yeswecange.com/agence-digitale-dakar en=https://yeswecange.com/agence-digitale-dakar x-default=https://yeswecange.com/agence-digitale-dakar
+ LD: [Organization] [WebSite] [Organization] [FAQPage]
+
+# en/-agence-digitale-kinshasa.html lang=en
+ T: Agence digitale à Kinshasa | YesWeCange
+ D: YesWeCange accompagne les entreprises de la RDC en marketing digital : stratégie digitale entreprise Kinshasa, tagging analytics et SEO, depuis Abidjan.
+ C: https://yeswecange.com/agence-digitale-kinshasa robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Agence digitale à Kinshasa YesWeCange
+ hreflang: fr=https://yeswecange.com/agence-digitale-kinshasa en=https://yeswecange.com/agence-digitale-kinshasa x-default=https://yeswecange.com/agence-digitale-kinshasa
+ LD: [Organization] [WebSite] [Organization] [FAQPage]
+
+# en/-blog-image-ia-libre-de-droit-ce-que-dit-la-loi.html lang=en
+ T: AI-generated images and copyright: what you actually need to know — YesWeCange
+ D: Is an image generated by Midjourney, DALL·E or Stable Diffusion really royalty-free? A clear look at copyright, licensing and your obligations.
+ C: https://yeswecange.com/blog/image-ia-libre-de-droit-ce-que-dit-la-loi robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: AI-generated images and copyright: what you actually need to know
+ hreflang: fr=https://yeswecange.com/blog/image-ia-libre-de-droit-ce-que-dit-la-loi en=https://yeswecange.com/blog/image-ia-libre-de-droit-ce-que-dit-la-loi x-default=https://yeswecange.com/blog/image-ia-libre-de-droit-ce-que-dit-la-loi
+ LD: [Organization] [WebSite] [BlogPosting]
+
+# en/-blog.html lang=en
+ T: Blog — YesWeCange
+ D: Articles, advice and news from YesWeCange on digital strategy in French-speaking Africa.
+ C: https://yeswecange.com/blog robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Our advice & news
+ hreflang: fr=https://yeswecange.com/blog en=https://yeswecange.com/blog x-default=https://yeswecange.com/blog
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# en/-certifications.html lang=en
+ T: Certifications — YesWeCange
+ D: The certifications and partnerships that back up the way we work.
+ C: https://yeswecange.com/certifications robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Expertise you canverify.
+ hreflang: fr=https://yeswecange.com/certifications en=https://yeswecange.com/certifications x-default=https://yeswecange.com/certifications
+ LD: [Organization] [WebSite] [SANS @context @@context/@graph graph:CollectionPage+ItemList] [BreadcrumbList]
+
+# en/-conditions-generales.html lang=en
+ T: Terms & conditions — YesWeCange
+ D: Terms of sale and use of YesWeCange services.
+ C: https://yeswecange.com/conditions-generales robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Terms & conditions
+ hreflang: fr=https://yeswecange.com/conditions-generales en=https://yeswecange.com/conditions-generales x-default=https://yeswecange.com/conditions-generales
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# en/-contact.html lang=en
+ T: Let's discuss your project. — YesWeCange
+ D: Get in touch now for a free quote. We reply within 24 hours.
+ C: https://yeswecange.com/contact robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Let's discuss your project.
+ hreflang: fr=https://yeswecange.com/contact en=https://yeswecange.com/contact x-default=https://yeswecange.com/contact
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# en/-devis.html lang=en
+ T: Get your personalised audit — YesWeCange
+ D: Describe your project in a few lines. We'll get back to you with a custom proposal within 24 hours.
+ C: https://yeswecange.com/devis robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Get your personalised audit
+ hreflang: fr=https://yeswecange.com/devis en=https://yeswecange.com/devis x-default=https://yeswecange.com/devis
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# en/-expertise-google-ads-meta-ads-afrique.html lang=en
+ T: Google Ads Afrique Agence Google & Meta Ads | YesWeCange
+ D: YesWeCange gère vos campagnes Google Ads Afrique et Meta Ads Afrique : publicité digitale Afrique pilotée par la donnée, du budget test au scaling.
+ C: https://yeswecange.com/expertise/google-ads-meta-ads-afrique robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Agence Google Ads & Meta Ads en Afrique
+ hreflang: fr=https://yeswecange.com/expertise/google-ads-meta-ads-afrique en=https://yeswecange.com/expertise/google-ads-meta-ads-afrique x-default=https://yeswecange.com/expertise/google-ads-meta-ads-afrique
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# en/-expertise-growth-performance-marketing-afrique.html lang=en
+ T: Agence Growth & Performance Marketing en Afrique | YesWeCange
+ D: Growth marketing orienté résultats pour entreprises en Afrique francophone : acquisition, tests rapides, canaux mobiles et WhatsApp. Audit gratuit.
+ C: https://yeswecange.com/expertise/growth-performance-marketing-afrique robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Growth & Performance Marketing : une croissance mesurable, pas un plan figé
+ hreflang: fr=https://yeswecange.com/expertise/growth-performance-marketing-afrique en=https://yeswecange.com/expertise/growth-performance-marketing-afrique x-default=https://yeswecange.com/expertise/growth-performance-marketing-afrique
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# en/-expertise-ia-marketing-automatisation.html lang=en
+ T: Agence IA Marketing & Automatisation en Afrique | YesWeCange
+ D: Marketing automation propulsé par l'IA : qualification de leads, contenu, reporting. Une agence qui applique l'IA à son propre référencement. Audit gratuit.
+ C: https://yeswecange.com/expertise/ia-marketing-automatisation robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: IA Marketing & Automatisation : gagner du temps sans perdre en personnalisation
+ hreflang: fr=https://yeswecange.com/expertise/ia-marketing-automatisation en=https://yeswecange.com/expertise/ia-marketing-automatisation x-default=https://yeswecange.com/expertise/ia-marketing-automatisation
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# en/-expertise-seo-geo-aeo.html lang=en
+ T: Agence SEO, GEO & AEO en Afrique Francophone | YesWeCange
+ D: Référencement Google et visibilité dans les IA génératives (ChatGPT, Claude, Perplexity). Audit technique complet et déploiement Schema.org.
+ C: https://yeswecange.com/expertise/seo-geo-aeo robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: SEO, GEO & AEO : être visible sur Google et cité par les IA génératives
+ hreflang: fr=https://yeswecange.com/expertise/seo-geo-aeo en=https://yeswecange.com/expertise/seo-geo-aeo x-default=https://yeswecange.com/expertise/seo-geo-aeo
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# en/-expertise-tracking-data-ga4-gtm.html lang=en
+ T: Tracking, Data & GTM Server-Side en Afrique | YesWeCange
+ D: Audit de tagging GTM/GA4, mise en place du tracking server-side : données plus fiables, conformité RGPD. Références : Winpart CI, La Clé des Châteaux.
+ C: https://yeswecange.com/expertise/tracking-data-ga4-gtm robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Tracking & Data : mesurez ce qui se passe vraiment sur votre site
+ hreflang: fr=https://yeswecange.com/expertise/tracking-data-ga4-gtm en=https://yeswecange.com/expertise/tracking-data-ga4-gtm x-default=https://yeswecange.com/expertise/tracking-data-ga4-gtm
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# en/-expertise-whatsapp-business-api.html lang=en
+ T: WhatsApp Business API pour Entreprises en Afrique | YesWeCange
+ D: Automatisez votre relation client sur WhatsApp : SAV, prise de commande, notifications. Mise en place de l'API WhatsApp Business en 2 à 4 semaines.
+ C: https://yeswecange.com/expertise/whatsapp-business-api robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: WhatsApp Business API : transformez votre canal de contact préféré en outil de vente
+ hreflang: fr=https://yeswecange.com/expertise/whatsapp-business-api en=https://yeswecange.com/expertise/whatsapp-business-api x-default=https://yeswecange.com/expertise/whatsapp-business-api
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# en/-faq.html lang=en
+ T: FAQ — YesWeCange
+ D: Everything you need to know before starting a project with us.
+ C: https://yeswecange.com/faq robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Frequently askedquestions
+ hreflang: fr=https://yeswecange.com/faq en=https://yeswecange.com/faq x-default=https://yeswecange.com/faq
+ LD: [Organization] [WebSite] [FAQPage] [BreadcrumbList]
+
+# en/-mentions-legales.html lang=en
+ T: Legal notice — YesWeCange
+ D: Legal notice for the YesWeCange website.
+ C: https://yeswecange.com/mentions-legales robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Legal notice
+ hreflang: fr=https://yeswecange.com/mentions-legales en=https://yeswecange.com/mentions-legales x-default=https://yeswecange.com/mentions-legales
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# en/-politique-de-confidentialite.html lang=en
+ T: Privacy policy — YesWeCange
+ D: YesWeCange privacy policy and personal data protection (GDPR).
+ C: https://yeswecange.com/politique-de-confidentialite robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Privacy policy
+ hreflang: fr=https://yeswecange.com/politique-de-confidentialite en=https://yeswecange.com/politique-de-confidentialite x-default=https://yeswecange.com/politique-de-confidentialite
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# en/-politique-de-cookies.html lang=en
+ T: Cookie policy — YesWeCange
+ D: YesWeCange cookie policy: cookie types, purposes and consent management.
+ C: https://yeswecange.com/politique-de-cookies robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Cookie policy
+ hreflang: fr=https://yeswecange.com/politique-de-cookies en=https://yeswecange.com/politique-de-cookies x-default=https://yeswecange.com/politique-de-cookies
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# en/-realisations.html lang=en
+ T: Réalisations — YesWeCange
+ D: Brands that chose to stand out. A look at the campaigns, conversational platforms and identities we have deployed — across Europe and Africa.
+ C: https://yeswecange.com/realisations robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: We bring all your projects to life, with passion.
+ hreflang: fr=https://yeswecange.com/realisations en=https://yeswecange.com/realisations x-default=https://yeswecange.com/realisations
+ LD: [Organization] [WebSite] [BreadcrumbList]
+
+# en/-secteurs-assurance.html lang=en
+ T: Marketing digital assurance en Afrique | YesWeCange
+ D: YesWeCange accompagne les assureurs en Afrique francophone : acquisition leads assurance digital et stratégie contenu assurance pour installer la confiance.
+ C: https://yeswecange.com/secteurs/assurance robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Marketing digital pour le secteur de l'assurance en Afrique
+ hreflang: fr=https://yeswecange.com/secteurs/assurance en=https://yeswecange.com/secteurs/assurance x-default=https://yeswecange.com/secteurs/assurance
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# en/-secteurs-banque.html lang=en
+ T: Marketing Digital pour le Secteur Bancaire en Afrique | YesWeCange
+ D: Acquisition de clients bancaires en ligne, dans le respect des contraintes réglementaires du secteur. Stratégie digitale sur-mesure pour banques africaines.
+ C: https://yeswecange.com/secteurs/banque robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Marketing digital pour le secteur bancaire : générer des leads qualifiés dans un cadre réglementé
+ hreflang: fr=https://yeswecange.com/secteurs/banque en=https://yeswecange.com/secteurs/banque x-default=https://yeswecange.com/secteurs/banque
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# en/-secteurs-fintech.html lang=en
+ T: Marketing Digital pour le Secteur Fintech en Afrique | YesWeCange
+ D: Mobile money, néobanques, paiement digital : stratégies marketing pour capter et rassurer les utilisateurs fintech en Afrique francophone.
+ C: https://yeswecange.com/secteurs/fintech robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Marketing digital pour la fintech : capter des utilisateurs sur un marché encore jeune
+ hreflang: fr=https://yeswecange.com/secteurs/fintech en=https://yeswecange.com/secteurs/fintech x-default=https://yeswecange.com/secteurs/fintech
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# en/-secteurs-telecom.html lang=en
+ T: Marketing digital télécom en Afrique | YesWeCange
+ D: YesWeCange accompagne les opérateurs télécom en Afrique : publicité digitale opérateur télécom, SEO produit et acquisition d'abonnés mobile.
+ C: https://yeswecange.com/secteurs/telecom robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Marketing digital pour le secteur télécom en Afrique
+ hreflang: fr=https://yeswecange.com/secteurs/telecom en=https://yeswecange.com/secteurs/telecom x-default=https://yeswecange.com/secteurs/telecom
+ LD: [Organization] [WebSite] [Service] [FAQPage] [BreadcrumbList]
+
+# en/-services.html lang=en
+ T: Nos Services — Stratégie, Publicité, Data & IA | YesWeCange
+ D: 10 services pour une stratégie digitale complète : growth marketing, publicité, WhatsApp Business, tracking, SEO/IA search... Devis personnalisé.
+ C: https://yeswecange.com/services robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Our services: a 360° agency for your entire digital strategy.
+ hreflang: fr=https://yeswecange.com/services en=https://yeswecange.com/services x-default=https://yeswecange.com/services
+ LD: [Organization] [WebSite] [graph:CollectionPage+ItemList] [ItemList] [FAQPage] [BreadcrumbList]
+
+# en/accueil.html lang=en
+ T: YesWeCange — Stand out.
+ D: YesWeCange is a digital agency for French-speaking Africa: strategy, social media, data mining, WhatsApp chatbots, SEO/SEA and branding — between Abidjan and Paris.
+ C: https://yeswecange.com robots=index, follow, max-image-preview:large, max-snippet:-1
+ H1 x1: Don't follow the flock. Stand out.
+ hreflang: fr=https://yeswecange.com en=https://yeswecange.com x-default=https://yeswecange.com
+ LD: [Organization] [WebSite] [SANS @context @@context/@graph graph:Organization+WebSite+WebPage] [FAQPage]

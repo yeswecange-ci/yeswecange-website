@@ -14,5 +14,7 @@ class Stat extends Model
         'value',
         'label_fr',
         'label_en',
+        'description_fr',
+        'description_en',
     ];
 }

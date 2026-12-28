@@ -8,18 +8,28 @@
 <meta name="google-site-verification" content="H0o1TMh8dbL4Vc0507W_b9wBzT8RIB9dFyHYNkh4jVA" />
 <meta name="msvalidate.01" content="7F61C7996EC87EF17F3420CCD78650F9" />
 @include('partials.seo')
-@php $en = app()->getLocale() === 'en'; @endphp
+@php
+  $en = app()->getLocale() === 'en';
+  // Identité de la refonte : même interrupteur que l'accueil 3D (ACCUEIL_3D)
+  $habillage = config('site.accueil_3d');
+@endphp
 <script>window.YWC_LOCALE = "{{ app()->getLocale() }}";</script>
 @vite(['resources/css/app.css', 'resources/js/app.js'])
+@if ($habillage)
+@vite(['resources/css/habillage.css', 'resources/js/habillage.js'])
+@endif
 @stack('head')
 </head>
-<body class="bg-white font-sans text-ywc-ink antialiased selection:bg-ywc-blue selection:text-white">
+<body class="{{ $habillage ? 'habillage ' : '' }}bg-white font-sans text-ywc-ink antialiased selection:bg-ywc-blue selection:text-white">
 @if (request()->routeIs('home'))
   @include('partials.loader')
 @endif
 <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[70] focus:rounded-lg focus:bg-ywc-blue focus:px-4 focus:py-2 focus:text-white">{{ app()->getLocale() === 'en' ? 'Skip to content' : 'Aller au contenu' }}</a>
 <div id="ywc-b" class="overflow-x-hidden">
 
+@if ($habillage)
+  @include('accueil3d.entete')
+@else
   <!-- NAV -->
   <header class="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6">
     <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 rounded-full border border-black/5 bg-white px-3 py-2.5 shadow-[0_10px_30px_-10px_rgba(10,10,15,0.18)] sm:px-5">
@@ -60,11 +70,15 @@
       </nav>
     </div>
   </header>
+@endif
 
   <main id="main">
     @yield('content')
   </main>
 
+@if ($habillage)
+  @include('partials.pied')
+@else
   <!-- FOOTER -->
   <footer class="border-t border-ywc-border-soft bg-white">
     <div class="mx-auto grid max-w-7xl gap-10 px-[30px] py-14 sm:grid-cols-2 lg:grid-cols-4">
@@ -119,6 +133,7 @@
       </div>
     </div>
   </footer>
+@endif
 </div>
 
 @php

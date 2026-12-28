@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\Service;
+use App\Support\ImageAutorisee;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
@@ -76,9 +77,11 @@ class ServiceController extends Controller
         $data = $request->validate([
             'order_column' => ['nullable', 'integer'],
             'icon' => ['nullable', 'string', 'max:10'],
-            'image' => ['nullable', 'image', 'max:2048'],
+            'image' => ['nullable', ...ImageAutorisee::regles()],
             'title_fr' => ['required', 'string', 'max:160'],
             'title_en' => ['required', 'string', 'max:160'],
+            'titre_court_fr' => ['nullable', 'string', 'max:40'],
+            'titre_court_en' => ['nullable', 'string', 'max:40'],
             'description_fr' => ['required', 'string', 'max:2000'],
             'description_en' => ['required', 'string', 'max:2000'],
             'tags_fr' => ['nullable', 'string', 'max:255'],

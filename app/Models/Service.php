@@ -15,6 +15,8 @@ class Service extends Model
         'image',
         'title_fr',
         'title_en',
+        'titre_court_fr',
+        'titre_court_en',
         'description_fr',
         'description_en',
         'tags_fr',

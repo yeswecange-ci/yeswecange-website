@@ -58,6 +58,8 @@ class StatController extends Controller
             'value' => ['required', 'string', 'max:20'],
             'label_fr' => ['required', 'string', 'max:60'],
             'label_en' => ['required', 'string', 'max:60'],
+            'description_fr' => ['nullable', 'string', 'max:200'],
+            'description_en' => ['nullable', 'string', 'max:200'],
         ]);
 
         $data['order_column'] = $data['order_column'] ?? 0;

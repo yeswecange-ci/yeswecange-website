@@ -116,6 +116,10 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'admin'])->group(fun
     Route::resource('portfolio-items', Admin\PortfolioItemController::class)->except('show');
     Route::resource('articles', Admin\ArticleController::class)->except('show');
 
+    Route::get('decor-images', [Admin\DecorImageController::class, 'index'])->name('decor-images.index');
+    Route::put('decor-images/{cle}', [Admin\DecorImageController::class, 'update'])->name('decor-images.update');
+    Route::delete('decor-images/{cle}', [Admin\DecorImageController::class, 'destroy'])->name('decor-images.destroy');
+
     Route::get('site-texts/{group}', [Admin\SiteTextController::class, 'edit'])->name('site-texts.edit');
     Route::put('site-texts/{group}', [Admin\SiteTextController::class, 'update'])->name('site-texts.update');
 

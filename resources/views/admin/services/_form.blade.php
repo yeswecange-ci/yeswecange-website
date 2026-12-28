@@ -50,8 +50,8 @@
     </div>
 
     <div>
-        <x-input-label for="image" value="Image (optionnelle, remplace l'icône sur la carte)" />
-        <input id="image" name="image" type="file" accept="image/*" class="mt-1 block w-full text-sm text-ywc-text-soft" />
+        <x-input-label for="image" value="Image (optionnelle, remplace l'icône sur la carte ; JPEG, PNG ou WebP, 2 Mo et 4000 px au plus)" />
+        <input id="image" name="image" type="file" accept="{{ \App\Support\ImageAutorisee::ACCEPT }}" class="mt-1 block w-full text-sm text-ywc-text-soft" />
         @if ($service?->image)
             <img src="{{ asset('storage/' . $service->image) }}" alt="" class="mt-2 h-16 rounded-lg border border-ywc-border object-cover">
         @endif
@@ -60,5 +60,16 @@
     <div class="flex items-center gap-2 pt-6">
         <input type="checkbox" id="feature" name="feature" value="1" @checked(old('feature', $service?->feature)) class="rounded border-ywc-border text-ywc-blue shadow-sm focus:ring-ywc-blue">
         <x-input-label for="feature" value="Carte mise en avant (plus large)" class="!mb-0" />
+    </div>
+
+    <div>
+        <x-input-label for="titre_court_fr" value="Titre court de l'accueil 3D (FR, optionnel)" />
+        <x-text-input id="titre_court_fr" name="titre_court_fr" class="mt-1 block w-full" :value="old('titre_court_fr', $service?->titre_court_fr)" maxlength="40" />
+        <x-input-error :messages="$errors->get('titre_court_fr')" class="mt-2" />
+    </div>
+    <div>
+        <x-input-label for="titre_court_en" value="Titre court de l'accueil 3D (EN, optionnel)" />
+        <x-text-input id="titre_court_en" name="titre_court_en" class="mt-1 block w-full" :value="old('titre_court_en', $service?->titre_court_en)" maxlength="40" />
+        <x-input-error :messages="$errors->get('titre_court_en')" class="mt-2" />
     </div>
 </div>
