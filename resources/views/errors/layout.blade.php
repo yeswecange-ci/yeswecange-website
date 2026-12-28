@@ -17,6 +17,15 @@
   .btn{display:inline-flex;align-items:center;gap:8px;background:#2b4dff;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:14px 26px;border-radius:12px;transition:background .2s}
   .btn:hover{background:#5b73ff}
 </style>
+@if (config('site.accueil_3d'))
+{{-- Couleurs de la refonte, en ligne : une page d'erreur ne doit dépendre ni de la base ni du build --}}
+<style>
+  body{font-family:Cabin,'Gill Sans','Helvetica Neue',Arial,sans-serif;background:#569AC9;color:#0B2B40}
+  .code{background:none;-webkit-text-fill-color:#fff}
+  p{color:#0B2B40}
+  .btn,.btn:hover{background:#0B2B40;border-radius:99px}
+</style>
+@endif
 </head>
 <body>
   <div class="card">

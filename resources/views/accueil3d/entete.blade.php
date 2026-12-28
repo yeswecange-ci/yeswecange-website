@@ -1,13 +1,14 @@
-<header>
+{{-- Partagé par l'accueil 3D et les pages intérieures (layouts/site) --}}
+<header class="entete">
 <a href="{{ route('home') }}" class="logo" aria-label="{{ __('accueil3d.accueil_logo') }}">@include('accueil3d.icones.marque')@include('accueil3d.icones.nom')</a>
 <nav aria-label="{{ __('accueil3d.menu_principal') }}" id="navigation">
-<a href="{{ route('home') }}" aria-current="page">{{ __('site.nav.home') }}</a>
-<a href="{{ route('services') }}">{{ __('site.nav.services') }}</a>
-<a href="{{ route('certifications') }}">{{ __('site.nav.certifications') }}</a>
-<a href="{{ route('blog.index') }}">Blog</a>
-<a href="{{ route('about') }}">{{ __('site.nav.about') }}</a>
-<a href="{{ route('faq') }}">{{ __('site.nav.faq') }}</a>
-<a href="{{ route('contact') }}">{{ __('site.nav.contact') }}</a>
+<a href="{{ route('home') }}" @if (request()->routeIs('home')) aria-current="page" @endif>{{ __('site.nav.home') }}</a>
+<a href="{{ route('services') }}" @if (request()->routeIs('services')) aria-current="page" @endif>{{ __('site.nav.services') }}</a>
+<a href="{{ route('certifications') }}" @if (request()->routeIs('certifications')) aria-current="page" @endif>{{ __('site.nav.certifications') }}</a>
+<a href="{{ route('blog.index') }}" @if (request()->routeIs('blog.*')) aria-current="page" @endif>Blog</a>
+<a href="{{ route('about') }}" @if (request()->routeIs('about')) aria-current="page" @endif>{{ __('site.nav.about') }}</a>
+<a href="{{ route('faq') }}" @if (request()->routeIs('faq')) aria-current="page" @endif>{{ __('site.nav.faq') }}</a>
+<a href="{{ route('contact') }}" @if (request()->routeIs('contact')) aria-current="page" @endif>{{ __('site.nav.contact') }}</a>
 <div class="langues" role="group" aria-label="{{ __('site.lang.switch') }}">
 @foreach (['fr', 'en'] as $langue)
 <a href="{{ route('locale.switch', $langue) }}" lang="{{ $langue }}" hreflang="{{ $langue }}" aria-label="{{ __('site.lang.'.$langue) }}" @if (app()->getLocale() === $langue) aria-current="true" @endif>{{ $langue }}</a>

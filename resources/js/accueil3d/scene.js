@@ -28,7 +28,8 @@ import iData from './icones/chart-pie.svg?raw';
 import iJeu from './icones/device-gamepad-2.svg?raw';
 import { unzlibSync } from 'three/addons/libs/fflate.module.js';
 import urlVoiture from './voiture.bin?url';
-import { initFormulaire, initMenu } from './formulaire.js';
+import { initFormulaire } from './formulaire.js';
+import { initMenu } from './menu.js';
 
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin, SplitText);
 
