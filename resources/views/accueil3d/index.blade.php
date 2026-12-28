@@ -32,7 +32,7 @@
 <body>
 @unless ($retour)
 {{-- L'entrée se prépare avant le premier affichage : pas de flash de la page, et une sécurité si la 3D ne démarre pas --}}
-<script>(function(r){if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&scrollY<50){r.classList.add('intro');setTimeout(function(){if(!r.classList.contains('joue'))r.classList.remove('intro')},9000)}})(document.documentElement)</script>
+<script>(function(r){try{if(sessionStorage.getItem('ywc-reprise')!==null)return}catch(e){}if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&scrollY<50){r.classList.add('intro');setTimeout(function(){if(!r.classList.contains('joue'))r.classList.remove('intro')},9000)}})(document.documentElement)</script>
 @endunless
 <a href="#accueil" class="evitement">{{ __('accueil3d.contenu') }}</a>
 <div id="chargement" aria-hidden="true">@include('accueil3d.icones.marque')</div>

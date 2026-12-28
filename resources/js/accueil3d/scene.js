@@ -408,7 +408,7 @@ async function demarrer() {
     const g = new THREE.Group(), L = F(9.6, 7.4), Hp = F(2.5, 2.3); g.position.set(0, 0, portiqueZ(k)); avenue.add(g);
     for (const x of [-1, 1]) piece(g, new THREE.BoxGeometry(0.32, 9, 0.32), M.metal, x * 7.2, SOL + 4.5, 0);
     for (const y of [0, 0.7]) piece(g, new THREE.BoxGeometry(14.8, 0.16, 0.16), M.metal, 0, SOL + 8 + y, 0);
-    const p = new THREE.Group(); p.position.set(0, SOL + 7.9, 0.35); g.add(p);
+    const p = new THREE.Group(); p.position.set(F(0, 0.9), SOL + 7.9, 0.35); p.scale.setScalar(F(1, 0.8)); g.add(p); // au téléphone : dans l'axe de la caméra, et entier
     piece(p, new RoundedBoxGeometry(L, Hp, 0.18, 3, 0.09), M.blanc);
     piece(p, planArrondi(L - 0.22, Hp - 0.22, 0.2), plat(toileDe(1024, Math.round(1024 * Hp / L), (x, l = 1024, h = Math.round(1024 * Hp / L)) => {
       x.fillStyle = '#2E78AC'; x.fillRect(0, 0, l, h); x.fillStyle = BLANC; x.beginPath(); x.roundRect(44, h / 2 - 72, 144, 144, 36); x.fill();
@@ -641,7 +641,7 @@ async function demarrer() {
   // ---------- Défilement ----------
   // Dix scènes, puis les contenus à lire (unité 10) et la fin (unité 11)
   const entete = $('header'), blocs = [...SCENES.map(id => $('#' + id)), $('#suite')], final = $('#fin');
-  let hauts = [];
+  let hauts = [], textes = [];                             // début de chaque section ; place du texte dans l'écran
   const versT = gsap.quickTo(pos, 't', { duration: mobile ? 0.25 : 0.4, ease: 'power2.out' });
   function lire() {
     const y = scrollY; let i = hauts.length - 1;
@@ -649,7 +649,8 @@ async function demarrer() {
     const suite = i + 1 < hauts.length ? hauts[i + 1] : racine.scrollHeight - innerHeight;
     return i + clamp((y - hauts[i]) / Math.max(1, suite - hauts[i]), 0, 1);
   }
-  const mesurer = () => { hauts = [...blocs.map(s => s.getBoundingClientRect().top + scrollY), final.getBoundingClientRect().top + scrollY - innerHeight * 0.35]; };
+  const mesurer = () => { hauts = [...blocs.map(s => s.getBoundingClientRect().top + scrollY), final.getBoundingClientRect().top + scrollY - innerHeight * 0.35];
+    textes = SCENES.map(id => $(`#${id} .texte, #${id} .services`)?.getBoundingClientRect().top - $(`#${id} .colle`).getBoundingClientRect().top); };
   mesurer();                                               // avant ScrollTrigger : si la page s'ouvre déjà défilée, il appelle lire() aussitôt
   ScrollTrigger.create({ start: 0, end: 'max', onUpdate: () => versT(lire()), onRefresh: () => { mesurer(); versT(lire()); } });
   $$('details').forEach(d => d.addEventListener('toggle', () => ScrollTrigger.refresh()));
@@ -696,11 +697,42 @@ async function demarrer() {
   addEventListener('resize', () => { const c = $('#scene'); if (c.clientWidth !== W || c.clientHeight !== H) tailler(); });
   ScrollTrigger.config({ ignoreMobileResize: true });
   tailler();
+  // Téléphone tourné, fenêtre passée d'un format à l'autre : tout le décor est bâti pour un format, on recharge au même endroit
+  let attente, avant;
+  addEventListener('resize', () => { if (!attente) avant = pos.t; clearTimeout(attente); attente = setTimeout(() => { // avant : la position change avec la hauteur des sections
+    attente = 0;
+    const enSaisie = $('#formulaire').contains(document.activeElement) || ['name', 'email', 'phone', 'company', 'message'].some(n => $('#formulaire').elements[n].value);
+    if (matchMedia('(max-aspect-ratio: 1/1)').matches === etroit || enSaisie) return;
+    try { sessionStorage.setItem('ywc-reprise', avant); } catch { /* stockage refusé : on repart du haut */ }
+    location.reload();
+  }, 350); });
 
   // ---------- Boucle ----------
   const cFond = new THREE.Color(), cCouloir = new THREE.Color(), vA = new THREE.Vector3(), vB = new THREE.Vector3(), vC = new THREE.Vector3(), haut3 = new THREE.Vector3(0, 1, 0);
   function pop(o, v) { o.visible = v > 0.004; o.scale.setScalar(Math.max(0.001, v)); }
   let zRoue = 0, tour = 0, pair = 0;
+  // Au téléphone, le sujet de chaque scène reste entre l'en-tête et le texte, quelle que soit la place libre.
+  // [hauteur du sujet, décalage de son centre sous le point visé], en largeurs d'écran
+  const SUJETS = { accueil: [1.02, 0], agence: [0.78, 0], services: [0.86, -0.04], chatbot: [0.96, 0.02], canaux: [0.7, 0.07], agences: [1.04, 0], certifications: [0.78, 0.12] };
+  function cadrerTelephone(t) {
+    const i = Math.min(SCENES.length - 1, Math.floor(t)), av = smoothstep(t, p(i, 0), p(i, 0.45)), ap = smoothstep(t, p(i, 0.6), p(i, 1));
+    const k = ap > 0 ? i + 1 : i, poids = ap > 0 ? ap : 1 - av, sujet = SUJETS[SCENES[k]];
+    if (!sujet || poids <= 0) return;
+    const haut = entete.offsetHeight + 4, bas = Math.max(haut + 60, textes[k] - 14), h = sujet[0] * W, c = H / 2 + sujet[1] * W;
+    const z = clamp((bas - haut) / h, 0.3, 1), y = clamp(c - S.haut * H, haut + h * z / 2, Math.max(haut + h * z / 2, bas - h * z / 2));
+    const zoom = 1 + (z - 1) * poids, decale = S.haut * H + (c - y / z - S.haut * H) * poids;
+    camera.setViewOffset(W, H, (W - W / zoom) / 2, decale, W / zoom, H / zoom); camera.updateMatrixWorld();
+  }
+  // Fin de page : le logo remonte et rétrécit pour rester entre l'en-tête et le titre, quelle que soit la hauteur du texte
+  const hautLogo = YF + 64 * U, basLogo = Math.min(...lettres.map(m => m.userData.c.y + m.geometry.boundingBox.min.y)), texteFin = final.firstElementChild;
+  function degagerLogo() {
+    const decalage = S.haut * H; camera.clearViewOffset(); camera.updateMatrixWorld();
+    const ecran = y => (1 - vC.set(0, y, ZF).project(camera).y) / 2 * H, a = ecran(hautLogo), b = ecran(basLogo);
+    const bas = Math.min(b - decalage, texteFin.getBoundingClientRect().top - 36), plafond = Math.min(a - decalage, entete.offsetHeight + 12);
+    const place = (bas - plafond) / (b - a), z = clamp(place, 0.3, 1);
+    $('#scene').style.opacity = clamp(place / 0.15 - 1, 0, 1); // plus de place du tout (écran très court) : le logo s'efface
+    camera.setViewOffset(W, H, (W - W / z) / 2, b - bas / z, W / z, H / z); camera.updateMatrixWorld();
+  }
   function image(dt, force) {
     const now = performance.now() / 1000, t = pos.t;
     tl.time(t); animerTitres(t); suivreListes(t);
@@ -710,7 +742,7 @@ async function demarrer() {
     cFond.copy(av < 0.5 ? pas.c : pas.d); scene.fog.color.copy(cFond);
     const etat = av < 0.6 ? (prec || { nuit: false, bleu: false }) : pas;
     entete.classList.toggle('clair', etat.nuit); entete.classList.toggle('sur-bleu', etat.bleu);
-    entete.classList.toggle('plein', t > 10 && t < 11.1);
+    entete.classList.toggle('plein', (t > 10 || (aspect < 1 && t > p(8, 0.6))) && t < 11.1);
     racine.style.setProperty('--fond', '#' + cFond.getHexString());
     uTps.value = now; uVeil.value = Math.max(A.veil, saut.v); veil.visible = uVeil.value > 0.005;
     // Pendant la lecture, un téléphone n'a besoin que d'une image sur deux
@@ -730,6 +762,9 @@ async function demarrer() {
     if (haute) camera.position.y = Math.max(0.8, camera.position.y);
     camera.lookAt(vB); camera.rotateZ(S.roulis);
     camera.setViewOffset(W, H, portrait ? 0 : -S.cote * W, S.haut * H, W, H); camera.updateMatrixWorld();
+    $('#scene').style.opacity = '';
+    racine.classList.toggle('lecture', t > 10.02 && t < 11.05);
+    if (t > 11.601) degagerLogo(); else if (portrait) cadrerTelephone(t);
     const recul = Math.hypot(S.ox, S.oy, S.oz) * f, plonge = t > q(0, 0.6) && t < 1;
     if (A.rail > 0.5) { scene.fog.near = 34; scene.fog.far = 120; } else if (ville) { scene.fog.near = 24; scene.fog.far = 96; } else if (haute) { scene.fog.near = recul + 16; scene.fog.far = recul + 95; } else { scene.fog.near = plonge ? 14 : recul + 12; scene.fog.far = plonge ? 46 : recul + 46; }
     plateau.position.copy(A.rail > 0.5 ? camera.position : vB);
@@ -883,6 +918,8 @@ async function demarrer() {
     scrollTo(0, (reponse || cible).getBoundingClientRect().top + scrollY - (reponse ? 110 : 0));
     $('#merci:not([hidden]), [aria-invalid]')?.focus({ preventScroll: true });
   }
+  let reprise = null; try { reprise = sessionStorage.getItem('ywc-reprise'); sessionStorage.removeItem('ywc-reprise'); } catch { /* stockage refusé */ }
+  if (reprise !== null) { const i = Math.min(hauts.length - 1, Math.floor(+reprise)), fin = hauts[i + 1] ?? racine.scrollHeight - innerHeight; scrollTo(0, hauts[i] + (reprise - i) * (fin - hauts[i])); }
   pos.t = lire(); INTRO.v = 0; image(0.016, true);
   etalonner();
   // L'entrée ne joue que si l'on arrive en haut de la page ; un geste, une touche ou « Passer » la termine

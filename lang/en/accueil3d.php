@@ -131,6 +131,7 @@ return [
         ],
     ],
 
+    'credits' => 'Credits',
     'voiture' => '3D car: Car Concept, Eric Chadwick and DGG,',
     'voiture_modifiee' => 'modified.',
 

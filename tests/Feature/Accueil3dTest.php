@@ -46,8 +46,9 @@ class Accueil3dTest extends TestCase
         $this->assertSame(1, substr_count($html, '<h1'));
         $this->assertSame(Service::count(), preg_match_all('/<img class="photo" data-tex="service-\d+"/', $html));
         $this->assertDoesNotMatchRegularExpression('/data-tex="[^>]*loading="lazy"/', $html);
-        $this->assertStringContainsString('Eric Chadwick', $html);
-        $this->assertStringContainsString('creativecommons.org/licenses/by/4.0', $html);
+        // Crédit de la voiture 3D, imposé par sa licence : dans les mentions légales, liées en bas de page
+        $this->assertStringContainsString('href="'.route('legal.mentions').'"', $html);
+        $this->visit('/mentions-legales', $langue)->assertSee('Eric Chadwick')->assertSee('creativecommons.org/licenses/by/4.0', false);
         // Une clé de traduction oubliée s'afficherait telle quelle
         $this->assertDoesNotMatchRegularExpression('/(accueil3d|site)\.[a-z_]+/', $html);
         $this->assertStringContainsString($langue === 'fr' ? 'Quelles zones YesWeCange' : 'Which areas does YesWeCange', $html);
