@@ -7,6 +7,7 @@
 return [
 
     'passer' => 'Passer',
+    'voir_3d' => 'Voir en 3D',
     'contenu' => 'Aller au contenu',
     'menu_principal' => 'Menu principal',
     'accueil_logo' => 'YesWeCange, accueil',

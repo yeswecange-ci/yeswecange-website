@@ -27,9 +27,6 @@ import iAppel from './icones/phone.svg?raw';
 import iData from './icones/chart-pie.svg?raw';
 import iJeu from './icones/device-gamepad-2.svg?raw';
 import { unzlibSync } from 'three/addons/libs/fflate.module.js';
-import urlVoiture from './voiture.bin?url';
-import { initFormulaire } from './formulaire.js';
-import { initMenu } from './menu.js';
 
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin, SplitText);
 
@@ -46,38 +43,22 @@ const ZP = -60, ZA = -110, ECART = 17, PORTIQUE = 21, portiqueZ = k => ZA - 30 -
 const ZC = portiqueZ(NM - 1) - 37, ZI = ZC - 130, ZV = ZI - 80, ZR = ZV - 80, ZM = ZR - 200, ZT = ZM - 140, ZF = ZT - 300, YF = 0;
 const { smoothstep, clamp, lerp } = THREE.MathUtils;
 
-initFormulaire();
-initMenu();
-
-// Sans WebGL, ou si la personne a demandé moins d'animations : version à plat, avec les photos
-let renderer = null;
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  try { renderer = new THREE.WebGLRenderer({ canvas: $('#scene'), powerPreference: 'high-performance', antialias: true }); } catch (e) { renderer = null; }
-}
-if (renderer) {
-  racine.classList.add('en3d');
-  demarrer().catch(e => { console.error(e); racine.classList.remove('en3d', 'intro', 'joue'); racine.classList.add('pret'); });
-} else { racine.classList.remove('intro'); racine.classList.add('pret'); }
-
-async function lireVoiture() {
-  const r = await fetch(urlVoiture);
-  if (!r.ok) throw new Error('Voiture 3D introuvable (' + r.status + ')');
-  return unzlibSync(new Uint8Array(await r.arrayBuffer()));
-}
-
 // Mots dessinés dans la scène : ils viennent de la page, donc de lang/, pour suivre la langue
 const MOTS = $('#scene').dataset;
 
-async function demarrer() {
-  let brut;
-  await Promise.all([lireVoiture().then(b => { brut = b; }), document.fonts.load('700 60px Cabin'), document.fonts.load('400 40px Cabin'), ...$$('img[data-tex]').map(i => i.decode().catch(() => {}))]);
+// Appelé par accueil3d.js quand tout le nécessaire est arrivé. depart = position de lecture à retrouver
+export async function demarrer(voiture, depart = null) {
+  const renderer = new THREE.WebGLRenderer({ canvas: $('#scene'), powerPreference: 'high-performance', antialias: true });
+  const brut = unzlibSync(voiture);
 
   // ---------- Rendu : un seul passage, sans post-traitement, pour rester fluide au téléphone ----------
   const mobile = matchMedia('(pointer: coarse)').matches;
   const etroit = matchMedia('(max-aspect-ratio: 1/1)').matches;
   const F = (large, haut) => etroit ? haut : large;
   const forcee = +new URLSearchParams(location.search).get('q');
-  let densite = forcee || Math.min(devicePixelRatio || 1, 1.75), reflets = !mobile;
+  // Définition : au plus fin que l'écran et le processeur supportent ; elle baisse et remonte toute seule (voir Qualité)
+  const dpr = devicePixelRatio || 1, FINE = Math.min(dpr, mobile ? 2.5 : 2), MINI = Math.min(dpr, mobile ? 1.25 : 0.8);
+  let densite = forcee || FINE, plafond = FINE, reflets = !mobile;
   renderer.toneMapping = THREE.NeutralToneMapping;
   const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(35, 1, 0.1, 320);
   scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
@@ -123,14 +104,24 @@ async function demarrer() {
     neon: new THREE.MeshStandardMaterial({ color: '#E6F2FA', emissive: '#A9D0EA', emissiveIntensity: 0.55, roughness: 0.4 })
   };
   const piece = (parent, geo, mat, x = 0, y = 0, z = 0) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); parent.add(m); return m; };
-  const imageTex = nom => $(`img[data-tex="${nom}"]`);
-  const texture = src => { const t = src instanceof HTMLCanvasElement ? new THREE.CanvasTexture(src) : new THREE.Texture(src); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = mobile ? 2 : 8; t.needsUpdate = true; return t; };
+  const texture = src => { const t = src instanceof HTMLCanvasElement ? new THREE.CanvasTexture(src) : new THREE.Texture(src || undefined); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = mobile ? 4 : 8; t.needsUpdate = !!src; return t; };
   const toileDe = (l, h, dessiner) => { const c = document.createElement('canvas'); c.width = l; c.height = h; dessiner(c.getContext('2d')); return texture(c); };
   const plat = map => new THREE.MeshBasicMaterial({ map, toneMapped: false, transparent: true });
   const rectangle = (l, h, r) => { const s = new THREE.Shape(), a = l / 2, b = h / 2; s.moveTo(-a + r, -b); s.lineTo(a - r, -b); s.absarc(a - r, -b + r, r, -Math.PI / 2, 0); s.lineTo(a, b - r); s.absarc(a - r, b - r, r, 0, Math.PI / 2); s.lineTo(-a + r, b); s.absarc(-a + r, b - r, r, Math.PI / 2, Math.PI); s.lineTo(-a, -b + r); s.absarc(-a + r, -b + r, r, Math.PI, Math.PI * 1.5); return s; };
   const planArrondi = (l, h, r) => { const g = new THREE.ShapeGeometry(rectangle(l, h, r), 12), p = g.attributes.position; for (let i = 0; i < p.count; i++) g.attributes.uv.setXY(i, p.getX(i) / l + 0.5, p.getY(i) / h + 0.5); return g; };
 
-  const texs = Object.fromEntries($$('img[data-tex]').map(i => [i.dataset.tex, texture(i)]));
+  // Les photos ne retardent pas l'ouverture : textures vides, remplies plus bas dans l'ordre où on les rencontre
+  const texs = Object.fromEntries($$('img[data-tex]').map(i => [i.dataset.tex, texture(null)])), arrivees = {};
+  const quandPrete = (nom, f) => { (arrivees[nom] ??= []).push(f); };
+  async function chargerPhotos() {
+    const ordre = ['decor-campagne', ...Object.keys(texs).filter(n => !n.startsWith('decor-')), 'decor-client'];
+    const suivante = async () => { for (let nom; (nom = ordre.shift());) {
+      const im = new Image(); im.src = $(`img[data-tex="${nom}"]`).getAttribute('src');
+      try { await im.decode(); } catch { im.src = $('img[data-tex="decor-campagne"]').getAttribute('src'); try { await im.decode(); } catch { continue; } }
+      texs[nom].image = im; texs[nom].needsUpdate = true; renderer.initTexture(texs[nom]); arrivees[nom]?.forEach(f => f(im));
+    } };
+    await Promise.all([suivante(), suivante(), suivante()]);
+  }
   const chargeur = new SVGLoader();
   const formes = d => chargeur.parse(`<svg xmlns="http://www.w3.org/2000/svg"><path d="${d}"/></svg>`).paths.flatMap(p => p.toShapes());
   // Icône ou texte extrudé, centré sur l'origine ; le SVG a l'axe Y vers le bas, d'où la rotation
@@ -359,13 +350,12 @@ async function demarrer() {
 
   // ---------- Avenue des services ----------
   const SOL = -4.9, avenue = new THREE.Group(); scene.add(avenue);
-  const SERVICES = LI.services.map(li => [titreDe(li), (texs[li.querySelector('img')?.dataset.tex]?.image.naturalWidth ? li.querySelector('img').dataset.tex : 'decor-campagne')]);
+  const SERVICES = LI.services.map(li => [titreDe(li), li.querySelector('img')?.dataset.tex || 'decor-campagne']);
   const LE = 9.6, HE = 6, ecrans = SERVICES.map(([nom, img], k) => {
     const p = panneaux3[k], g = new THREE.Group(); g.position.set(p.x, 0, p.z); g.rotation.y = p.ry; avenue.add(g);
     piece(g, new RoundedBoxGeometry(LE + 0.5, HE + 0.5, 0.6, 4, 0.2), M.encre, 0, 0, -0.34);
-    const r = texs[img].image.naturalWidth / texs[img].image.naturalHeight, su = Math.min(1, 1.6 / r);
     const m = piece(g, new THREE.PlaneGeometry(LE, HE), new THREE.ShaderMaterial({
-      uniforms: { uT: { value: texs[img] }, uG: { value: 0 }, uVoile: { value: 0 }, uB: { value: new THREE.Color(BLEU) }, uN: { value: new THREE.Color('#0F3A55') }, uS: { value: su } },
+      uniforms: { uT: { value: texs[img] }, uG: { value: 0 }, uVoile: { value: 0 }, uB: { value: new THREE.Color(BLEU) }, uN: { value: new THREE.Color('#0F3A55') }, uS: { value: 1 } },
       vertexShader: 'varying vec2 vU; void main() { vU = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
       fragmentShader: `uniform sampler2D uT; uniform float uG, uVoile, uS; uniform vec3 uB, uN; varying vec2 vU;
         void main() {
@@ -378,6 +368,7 @@ async function demarrer() {
           #include <colorspace_fragment>
         }`
     }));
+    quandPrete(img, im => { m.material.uniforms.uS.value = Math.min(1, 1.6 * im.naturalHeight / im.naturalWidth); });
     const gt = texte3D(nom, 0.92, 0.36), et = Math.min(1, LE / gt.userData.l), titre = piece(g, gt, M.neon, -LE / 2 + gt.userData.l * et / 2, HE / 2 + 1.02, 0.1); titre.scale.setScalar(et);
     for (const x of [-3, 3]) piece(g, new THREE.BoxGeometry(0.35, -SOL, 0.35), M.encre, x, SOL / 2 - 0.4, -0.6);
     return { g, m, titre };
@@ -528,7 +519,7 @@ async function demarrer() {
   // Le client : sa photo sur un jeton
   const jeton = new THREE.Group(); scene.add(jeton);
   piece(jeton, new THREE.CylinderGeometry(0.92, 0.92, 0.2, 64).rotateX(Math.PI / 2), M.blanc);
-  const disque = new THREE.CircleGeometry(0.84, 64); { const im = imageTex('decor-client'), uv = disque.attributes.uv, k = 0.34; for (let i = 0; i < uv.count; i++) uv.setXY(i, 0.5 + (uv.getX(i) - 0.5) * k, 0.62 + (uv.getY(i) - 0.5) * k * im.naturalWidth / im.naturalHeight); }
+  const disque = new THREE.CircleGeometry(0.84, 64); quandPrete('decor-client', im => { const uv = disque.attributes.uv, k = 0.34; for (let i = 0; i < uv.count; i++) uv.setXY(i, 0.5 + (uv.getX(i) - 0.5) * k, 0.62 + (uv.getY(i) - 0.5) * k * im.naturalWidth / im.naturalHeight); uv.needsUpdate = true; });
   piece(jeton, disque, new THREE.MeshBasicMaterial({ map: texs['decor-client'], toneMapped: false }), 0, 0, 0.104);
 
   // Au moment de partir, l'écran devient blanc et on entre dedans
@@ -884,17 +875,30 @@ async function demarrer() {
 
   // ---------- Qualité ----------
   const baisser = () => { if (reflets) { reflets = false; sol.material = new THREE.MeshBasicMaterial({ color: NUIT, toneMapped: false }); sol.onBeforeRender = () => {}; }
-    if (densite <= 0.8) return; densite = Math.max(0.8, densite - 0.3); tailler(); };
+    if (densite <= MINI) return; plafond = densite - 0.25; densite = Math.max(MINI, densite - 0.3); tailler(); };
   let somme = 0, nb = 0;
   function surveiller(dt) {                                // filet de sécurité pendant la visite
     if (forcee || dt > 0.2) return;
     somme += dt; if (++nb < 24) return;
-    const m = somme / nb; somme = nb = 0; if (m > 0.024) baisser();
+    const m = somme / nb; somme = nb = 0;
+    if (fin) { if (m > 0.036 && nette > densite) { nette = Math.max(densite, nette - 0.4); definir(nette); } return; } // à l'arrêt, l'image n'a presque pas à bouger : on tolère plus
+    if (m > 0.024) { bon = 0; baisser(); } else if (m < 0.018 && ++bon > 8 && densite < plafond - 0.01) { bon = 0; densite = Math.min(plafond, densite + 0.25); tailler(); }
+  }
+  // Dès que le défilement s'arrête, l'image passe à la définition fine : c'est là qu'on lit et qu'on regarde
+  let bon = 0, tAvant = 0, repos = 0, fin = false, nette = FINE;
+  const definir = v => { const d = densite; densite = v; tailler(); densite = d; };
+  function affiner(dt) {
+    if (forcee || densite >= nette) { if (fin) { fin = false; tailler(); } return; }
+    repos = Math.abs(pos.t - tAvant) < 0.0002 ? repos + dt : 0; tAvant = pos.t;
+    const calme = repos > 0.25; if (calme === fin) return;
+    fin = calme; somme = nb = 0; definir(fin ? nette : densite);
   }
   // Chaque décor est dessiné une fois en miniature pendant que le canvas est encore invisible :
   // rien ne se compile au moment où une scène apparaît
   async function prechauffer() {
-    const vraie = densite; densite = 0.15; tailler();
+    const vraie = densite; densite = 0.15; tailler(); image(0.016, true);
+    // Compilation en parallèle quand le navigateur sait faire : la page ne se fige pas
+    await Promise.race([renderer.compileAsync(scene, camera).catch(() => {}), new Promise(r => setTimeout(r, 4000))]);
     for (const t of [0, 0.95, q(1, 0.7), p(1, 0.5), q(2, 0.02), q(2, 0.3), q(3, 0.4), q(4, 0.9), q(5, 0.3), q(6, 0.7), q(7, 0.4), q(8, 0.4), q(9, 0.4), 10.5, 11.98]) { pos.t = t; image(0.016, true); await new Promise(requestAnimationFrame); }
     if (racine.classList.contains('intro')) { E.ville = E.phares = E.env = E.jour = 1; imageEntree(); Object.assign(E, { ville: 0, phares: 0, env: 0, jour: 0 }); }
     densite = vraie; tailler();
@@ -906,8 +910,9 @@ async function demarrer() {
     cout(); for (let k = 0; k < 3; k++) { if (Math.min(cout(), cout()) < 12) break; baisser(); cout(); }
   }
   let dernier = performance.now();
-  const boucle = () => { const n = performance.now(), dt = Math.min(0.1, (n - dernier) / 1000); surveiller((n - dernier) / 1000); dernier = n; image(dt); };
+  const boucle = () => { const n = performance.now(), dt = Math.min(0.1, (n - dernier) / 1000); surveiller((n - dernier) / 1000); dernier = n; affiner(dt); image(dt); };
 
+  chargerPhotos();
   await prechauffer();
   ScrollTrigger.refresh();
   // Retour du formulaire ou adresse avec ancre : la 3D a changé la hauteur des sections, on se replace donc soi-même
@@ -919,7 +924,8 @@ async function demarrer() {
     $('#merci:not([hidden]), [aria-invalid]')?.focus({ preventScroll: true });
   }
   let reprise = null; try { reprise = sessionStorage.getItem('ywc-reprise'); sessionStorage.removeItem('ywc-reprise'); } catch { /* stockage refusé */ }
-  if (reprise !== null) { const i = Math.min(hauts.length - 1, Math.floor(+reprise)), fin = hauts[i + 1] ?? racine.scrollHeight - innerHeight; scrollTo(0, hauts[i] + (reprise - i) * (fin - hauts[i])); }
+  reprise ??= depart;
+  if (reprise !== null && !cible) { const i = Math.min(hauts.length - 1, Math.floor(+reprise)), fin = hauts[i + 1] ?? racine.scrollHeight - innerHeight; scrollTo(0, hauts[i] + (reprise - i) * (fin - hauts[i])); }
   pos.t = lire(); INTRO.v = 0; image(0.016, true);
   etalonner();
   // L'entrée ne joue que si l'on arrive en haut de la page ; un geste, une touche ou « Passer » la termine
@@ -931,7 +937,7 @@ async function demarrer() {
     let fini = false; const film = filmEntree(); imageEntree(); racine.classList.add('pret', 'joue');
     const passer = $('#passer'), gestes = ['wheel', 'touchmove', 'keydown'];
     const finir = () => {
-      if (fini) return; fini = true; film.kill(); gsap.ticker.remove(imageEntree); gestes.forEach(g => removeEventListener(g, finir)); rangerEntree();
+      if (fini) return; fini = true; try { sessionStorage.setItem('ywc-vu', 1); } catch { /* stockage refusé : le film rejouera */ } film.kill(); gsap.ticker.remove(imageEntree); gestes.forEach(g => removeEventListener(g, finir)); rangerEntree();
       INTRO.v = 1; image(1, true); eclair.visible = true; racine.classList.remove('intro', 'joue'); ScrollTrigger.refresh(); lancer(); ouvrir();
       gsap.fromTo(eclair.material.uniforms.uV, { value: 1 }, { value: 0, duration: 0.7, ease: 'power2.out', onComplete: () => { eclair.visible = false; } });
       gsap.from('#accueil .texte > *', { y: 34, autoAlpha: 0, duration: 0.7, ease: 'power3.out', stagger: 0.09, delay: 0.35, clearProps: 'transform,opacity,visibility' });

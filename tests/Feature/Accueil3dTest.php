@@ -45,7 +45,11 @@ class Accueil3dTest extends TestCase
 
         $this->assertSame(1, substr_count($html, '<h1'));
         $this->assertSame(Service::count(), preg_match_all('/<img class="photo" data-tex="service-\d+"/', $html));
-        $this->assertDoesNotMatchRegularExpression('/data-tex="[^>]*loading="lazy"/', $html);
+        // Les photos ne doivent jamais retarder l'ouverture de la page : la scène les charge ensuite
+        $this->assertDoesNotMatchRegularExpression('/<img(?![^>]*loading="lazy")[^>]*data-tex=/', $html);
+        foreach (config('site.logos_clients') as $fichier => $nom) {
+            $this->assertFileExists(public_path('images/clients/legers/'.pathinfo($fichier, PATHINFO_FILENAME).'.webp'));
+        }
         // Crédit de la voiture 3D, imposé par sa licence : dans les mentions légales, liées en bas de page
         $this->assertStringContainsString('href="'.route('legal.mentions').'"', $html);
         $this->visit('/mentions-legales', $langue)->assertSee('Eric Chadwick')->assertSee('creativecommons.org/licenses/by/4.0', false);
