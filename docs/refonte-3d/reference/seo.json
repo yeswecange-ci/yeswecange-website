@@ -1,0 +1,1916 @@
+{
+    "/": {
+        "fr": {
+            "lang": "fr",
+            "title": "YesWeCange — Agence Digitale en Afrique Francophone (Abidjan)",
+            "description": "Agence digitale basée à Abidjan : stratégie, publicité, data et IA marketing pour entreprises en Côte d'Ivoire, au Sénégal et en RDC. Audit gratuit.",
+            "canonical": "",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "",
+                "en": "",
+                "x-default": ""
+            },
+            "h1": [
+                "YesWeCange, l'agence digitale qui fait grandir votre entreprise en Afrique francophone"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "YesWeCange — Agence Digitale en Afrique Francophone (Abidjan)",
+                "og:description": "Agence digitale basée à Abidjan : stratégie, publicité, data et IA marketing pour entreprises en Côte d'Ivoire, au Sénégal et en RDC. Audit gratuit.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "YesWeCange — Agence Digitale en Afrique Francophone (Abidjan)",
+                "og:url": "",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                [
+                    "Organization",
+                    "WebSite",
+                    "WebPage"
+                ],
+                "FAQPage"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "YesWeCange — Stand out.",
+            "description": "YesWeCange is a digital agency for French-speaking Africa: strategy, social media, data mining, WhatsApp chatbots, SEO/SEA and branding — between Abidjan and Paris.",
+            "canonical": "",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "",
+                "en": "",
+                "x-default": ""
+            },
+            "h1": [
+                "Don't follow the flock. Stand out."
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "YesWeCange — Stand out.",
+                "og:description": "YesWeCange is a digital agency for French-speaking Africa: strategy, social media, data mining, WhatsApp chatbots, SEO/SEA and branding — between Abidjan and Paris.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "YesWeCange — Stand out.",
+                "og:url": "",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                [
+                    "Organization",
+                    "WebSite",
+                    "WebPage"
+                ],
+                "FAQPage"
+            ]
+        }
+    },
+    "/a-propos": {
+        "fr": {
+            "lang": "fr",
+            "title": "À propos — YesWeCange",
+            "description": "YesWeCange existe pour une seule raison : la ressemblance tue les marques. Nous construisons des identités qui se remarquent, se retiennent et se préfèrent — entre Paris et Abidjan.",
+            "canonical": "/a-propos",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/a-propos",
+                "en": "/a-propos",
+                "x-default": "/a-propos"
+            },
+            "h1": [
+                "On ne vend pas du consensus.On vend la différence."
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "À propos — YesWeCange",
+                "og:description": "YesWeCange existe pour une seule raison : la ressemblance tue les marques. Nous construisons des identités qui se remarquent, se retiennent et se préfèrent — entre Paris et Abidjan.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "À propos — YesWeCange",
+                "og:url": "/a-propos",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "À propos — YesWeCange",
+            "description": "YesWeCange exists for one reason: sameness kills brands. We build identities that get noticed, remembered and chosen — between Paris and Abidjan.",
+            "canonical": "/a-propos",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/a-propos",
+                "en": "/a-propos",
+                "x-default": "/a-propos"
+            },
+            "h1": [
+                "We don't sell consensus.We sell difference."
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "À propos — YesWeCange",
+                "og:description": "YesWeCange exists for one reason: sameness kills brands. We build identities that get noticed, remembered and chosen — between Paris and Abidjan.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "À propos — YesWeCange",
+                "og:url": "/a-propos",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/agence-digitale-abidjan": {
+        "fr": {
+            "lang": "fr",
+            "title": "Agence Digitale à Abidjan (Cocody) YesWeCange",
+            "description": "Agence digitale basée à Cocody, Abidjan. Stratégie, publicité et data pour entreprises ivoiriennes. Références : Orange CI, Winpart CI. RDV possible.",
+            "canonical": "/agence-digitale-abidjan",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/agence-digitale-abidjan",
+                "en": "/agence-digitale-abidjan",
+                "x-default": "/agence-digitale-abidjan"
+            },
+            "h1": [
+                "Agence digitale à Abidjan : votre partenaire de croissance basé à Cocody"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence Digitale à Abidjan (Cocody) YesWeCange",
+                "og:description": "Agence digitale basée à Cocody, Abidjan. Stratégie, publicité et data pour entreprises ivoiriennes. Références : Orange CI, Winpart CI. RDV possible.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence Digitale à Abidjan (Cocody) YesWeCange",
+                "og:url": "/agence-digitale-abidjan",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "LocalBusiness",
+                "FAQPage"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Agence Digitale à Abidjan (Cocody) YesWeCange",
+            "description": "Agence digitale basée à Cocody, Abidjan. Stratégie, publicité et data pour entreprises ivoiriennes. Références : Orange CI, Winpart CI. RDV possible.",
+            "canonical": "/agence-digitale-abidjan",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/agence-digitale-abidjan",
+                "en": "/agence-digitale-abidjan",
+                "x-default": "/agence-digitale-abidjan"
+            },
+            "h1": [
+                "Agence digitale à Abidjan : votre partenaire de croissance basé à Cocody"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence Digitale à Abidjan (Cocody) YesWeCange",
+                "og:description": "Agence digitale basée à Cocody, Abidjan. Stratégie, publicité et data pour entreprises ivoiriennes. Références : Orange CI, Winpart CI. RDV possible.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence Digitale à Abidjan (Cocody) YesWeCange",
+                "og:url": "/agence-digitale-abidjan",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "LocalBusiness",
+                "FAQPage"
+            ]
+        }
+    },
+    "/agence-digitale-dakar": {
+        "fr": {
+            "lang": "fr",
+            "title": "Agence digitale à Dakar | YesWeCange",
+            "description": "YesWeCange accompagne les entreprises sénégalaises en marketing digital : stratégie digitale entreprise Dakar, pilotée depuis notre bureau d'Abidjan.",
+            "canonical": "/agence-digitale-dakar",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/agence-digitale-dakar",
+                "en": "/agence-digitale-dakar",
+                "x-default": "/agence-digitale-dakar"
+            },
+            "h1": [
+                "Agence digitale à Dakar YesWeCange"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence digitale à Dakar | YesWeCange",
+                "og:description": "YesWeCange accompagne les entreprises sénégalaises en marketing digital : stratégie digitale entreprise Dakar, pilotée depuis notre bureau d'Abidjan.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence digitale à Dakar | YesWeCange",
+                "og:url": "/agence-digitale-dakar",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Organization",
+                "FAQPage"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Agence digitale à Dakar | YesWeCange",
+            "description": "YesWeCange accompagne les entreprises sénégalaises en marketing digital : stratégie digitale entreprise Dakar, pilotée depuis notre bureau d'Abidjan.",
+            "canonical": "/agence-digitale-dakar",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/agence-digitale-dakar",
+                "en": "/agence-digitale-dakar",
+                "x-default": "/agence-digitale-dakar"
+            },
+            "h1": [
+                "Agence digitale à Dakar YesWeCange"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence digitale à Dakar | YesWeCange",
+                "og:description": "YesWeCange accompagne les entreprises sénégalaises en marketing digital : stratégie digitale entreprise Dakar, pilotée depuis notre bureau d'Abidjan.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence digitale à Dakar | YesWeCange",
+                "og:url": "/agence-digitale-dakar",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Organization",
+                "FAQPage"
+            ]
+        }
+    },
+    "/agence-digitale-kinshasa": {
+        "fr": {
+            "lang": "fr",
+            "title": "Agence digitale à Kinshasa | YesWeCange",
+            "description": "YesWeCange accompagne les entreprises de la RDC en marketing digital : stratégie digitale entreprise Kinshasa, tagging analytics et SEO, depuis Abidjan.",
+            "canonical": "/agence-digitale-kinshasa",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/agence-digitale-kinshasa",
+                "en": "/agence-digitale-kinshasa",
+                "x-default": "/agence-digitale-kinshasa"
+            },
+            "h1": [
+                "Agence digitale à Kinshasa YesWeCange"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence digitale à Kinshasa | YesWeCange",
+                "og:description": "YesWeCange accompagne les entreprises de la RDC en marketing digital : stratégie digitale entreprise Kinshasa, tagging analytics et SEO, depuis Abidjan.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence digitale à Kinshasa | YesWeCange",
+                "og:url": "/agence-digitale-kinshasa",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Organization",
+                "FAQPage"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Agence digitale à Kinshasa | YesWeCange",
+            "description": "YesWeCange accompagne les entreprises de la RDC en marketing digital : stratégie digitale entreprise Kinshasa, tagging analytics et SEO, depuis Abidjan.",
+            "canonical": "/agence-digitale-kinshasa",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/agence-digitale-kinshasa",
+                "en": "/agence-digitale-kinshasa",
+                "x-default": "/agence-digitale-kinshasa"
+            },
+            "h1": [
+                "Agence digitale à Kinshasa YesWeCange"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence digitale à Kinshasa | YesWeCange",
+                "og:description": "YesWeCange accompagne les entreprises de la RDC en marketing digital : stratégie digitale entreprise Kinshasa, tagging analytics et SEO, depuis Abidjan.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence digitale à Kinshasa | YesWeCange",
+                "og:url": "/agence-digitale-kinshasa",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Organization",
+                "FAQPage"
+            ]
+        }
+    },
+    "/blog": {
+        "fr": {
+            "lang": "fr",
+            "title": "Blog — YesWeCange",
+            "description": "Articles, conseils et actualités de YesWeCange sur la stratégie digitale en Afrique francophone.",
+            "canonical": "/blog",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/blog",
+                "en": "/blog",
+                "x-default": "/blog"
+            },
+            "h1": [
+                "Nos conseils & actualités"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Blog — YesWeCange",
+                "og:description": "Articles, conseils et actualités de YesWeCange sur la stratégie digitale en Afrique francophone.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Blog — YesWeCange",
+                "og:url": "/blog",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Blog — YesWeCange",
+            "description": "Articles, advice and news from YesWeCange on digital strategy in French-speaking Africa.",
+            "canonical": "/blog",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/blog",
+                "en": "/blog",
+                "x-default": "/blog"
+            },
+            "h1": [
+                "Our advice & news"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Blog — YesWeCange",
+                "og:description": "Articles, advice and news from YesWeCange on digital strategy in French-speaking Africa.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Blog — YesWeCange",
+                "og:url": "/blog",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/blog/article-de-reference": {
+        "fr": {
+            "lang": "fr",
+            "title": "Article de référence — YesWeCange",
+            "description": "Extrait de référence.",
+            "canonical": "/blog/article-de-reference",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/blog/article-de-reference",
+                "en": "/blog/article-de-reference",
+                "x-default": "/blog/article-de-reference"
+            },
+            "h1": [
+                "Article de référence"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Article de référence — YesWeCange",
+                "og:description": "Extrait de référence.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Article de référence — YesWeCange",
+                "og:url": "/blog/article-de-reference",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BlogPosting"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Reference article — YesWeCange",
+            "description": "Reference excerpt.",
+            "canonical": "/blog/article-de-reference",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/blog/article-de-reference",
+                "en": "/blog/article-de-reference",
+                "x-default": "/blog/article-de-reference"
+            },
+            "h1": [
+                "Reference article"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Reference article — YesWeCange",
+                "og:description": "Reference excerpt.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Reference article — YesWeCange",
+                "og:url": "/blog/article-de-reference",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BlogPosting"
+            ]
+        }
+    },
+    "/certifications": {
+        "fr": {
+            "lang": "fr",
+            "title": "Certifications — YesWeCange",
+            "description": "Les certifications et partenariats qui garantissent la façon dont nous travaillons.",
+            "canonical": "/certifications",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/certifications",
+                "en": "/certifications",
+                "x-default": "/certifications"
+            },
+            "h1": [
+                "Une expertisevérifiable."
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Certifications — YesWeCange",
+                "og:description": "Les certifications et partenariats qui garantissent la façon dont nous travaillons.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Certifications — YesWeCange",
+                "og:url": "/certifications",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                [
+                    "CollectionPage",
+                    "ItemList"
+                ],
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Certifications — YesWeCange",
+            "description": "The certifications and partnerships that back up the way we work.",
+            "canonical": "/certifications",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/certifications",
+                "en": "/certifications",
+                "x-default": "/certifications"
+            },
+            "h1": [
+                "Expertise you canverify."
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Certifications — YesWeCange",
+                "og:description": "The certifications and partnerships that back up the way we work.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Certifications — YesWeCange",
+                "og:url": "/certifications",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                [
+                    "CollectionPage",
+                    "ItemList"
+                ],
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/conditions-generales": {
+        "fr": {
+            "lang": "fr",
+            "title": "Conditions générales — YesWeCange",
+            "description": "Conditions générales de vente et d'utilisation des prestations YesWeCange.",
+            "canonical": "/conditions-generales",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/conditions-generales",
+                "en": "/conditions-generales",
+                "x-default": "/conditions-generales"
+            },
+            "h1": [
+                "Conditions générales"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Conditions générales — YesWeCange",
+                "og:description": "Conditions générales de vente et d'utilisation des prestations YesWeCange.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Conditions générales — YesWeCange",
+                "og:url": "/conditions-generales",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Terms & conditions — YesWeCange",
+            "description": "Terms of sale and use of YesWeCange services.",
+            "canonical": "/conditions-generales",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/conditions-generales",
+                "en": "/conditions-generales",
+                "x-default": "/conditions-generales"
+            },
+            "h1": [
+                "Terms & conditions"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Terms & conditions — YesWeCange",
+                "og:description": "Terms of sale and use of YesWeCange services.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Terms & conditions — YesWeCange",
+                "og:url": "/conditions-generales",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/contact": {
+        "fr": {
+            "lang": "fr",
+            "title": "Discutons de votre projet. — YesWeCange",
+            "description": "Contactez-nous dès maintenant pour un devis gratuit. On vous répond sous 24h.",
+            "canonical": "/contact",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/contact",
+                "en": "/contact",
+                "x-default": "/contact"
+            },
+            "h1": [
+                "Discutons de votre projet."
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Discutons de votre projet. — YesWeCange",
+                "og:description": "Contactez-nous dès maintenant pour un devis gratuit. On vous répond sous 24h.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Discutons de votre projet. — YesWeCange",
+                "og:url": "/contact",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Let's discuss your project. — YesWeCange",
+            "description": "Get in touch now for a free quote. We reply within 24 hours.",
+            "canonical": "/contact",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/contact",
+                "en": "/contact",
+                "x-default": "/contact"
+            },
+            "h1": [
+                "Let's discuss your project."
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Let's discuss your project. — YesWeCange",
+                "og:description": "Get in touch now for a free quote. We reply within 24 hours.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Let's discuss your project. — YesWeCange",
+                "og:url": "/contact",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/devis": {
+        "fr": {
+            "lang": "fr",
+            "title": "Obtenez votre audit personnalisé — YesWeCange",
+            "description": "Décrivez votre projet en quelques lignes. Nous revenons vers vous avec une proposition sur-mesure sous 24h.",
+            "canonical": "/devis",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/devis",
+                "en": "/devis",
+                "x-default": "/devis"
+            },
+            "h1": [
+                "Obtenez votre audit personnalisé"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Obtenez votre audit personnalisé — YesWeCange",
+                "og:description": "Décrivez votre projet en quelques lignes. Nous revenons vers vous avec une proposition sur-mesure sous 24h.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Obtenez votre audit personnalisé — YesWeCange",
+                "og:url": "/devis",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Get your personalised audit — YesWeCange",
+            "description": "Describe your project in a few lines. We'll get back to you with a custom proposal within 24 hours.",
+            "canonical": "/devis",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/devis",
+                "en": "/devis",
+                "x-default": "/devis"
+            },
+            "h1": [
+                "Get your personalised audit"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Get your personalised audit — YesWeCange",
+                "og:description": "Describe your project in a few lines. We'll get back to you with a custom proposal within 24 hours.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Get your personalised audit — YesWeCange",
+                "og:url": "/devis",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/expertise/google-ads-meta-ads-afrique": {
+        "fr": {
+            "lang": "fr",
+            "title": "Google Ads Afrique Agence Google & Meta Ads | YesWeCange",
+            "description": "YesWeCange gère vos campagnes Google Ads Afrique et Meta Ads Afrique : publicité digitale Afrique pilotée par la donnée, du budget test au scaling.",
+            "canonical": "/expertise/google-ads-meta-ads-afrique",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/google-ads-meta-ads-afrique",
+                "en": "/expertise/google-ads-meta-ads-afrique",
+                "x-default": "/expertise/google-ads-meta-ads-afrique"
+            },
+            "h1": [
+                "Agence Google Ads & Meta Ads en Afrique"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Google Ads Afrique Agence Google & Meta Ads | YesWeCange",
+                "og:description": "YesWeCange gère vos campagnes Google Ads Afrique et Meta Ads Afrique : publicité digitale Afrique pilotée par la donnée, du budget test au scaling.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Google Ads Afrique Agence Google & Meta Ads | YesWeCange",
+                "og:url": "/expertise/google-ads-meta-ads-afrique",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Google Ads Afrique Agence Google & Meta Ads | YesWeCange",
+            "description": "YesWeCange gère vos campagnes Google Ads Afrique et Meta Ads Afrique : publicité digitale Afrique pilotée par la donnée, du budget test au scaling.",
+            "canonical": "/expertise/google-ads-meta-ads-afrique",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/google-ads-meta-ads-afrique",
+                "en": "/expertise/google-ads-meta-ads-afrique",
+                "x-default": "/expertise/google-ads-meta-ads-afrique"
+            },
+            "h1": [
+                "Agence Google Ads & Meta Ads en Afrique"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Google Ads Afrique Agence Google & Meta Ads | YesWeCange",
+                "og:description": "YesWeCange gère vos campagnes Google Ads Afrique et Meta Ads Afrique : publicité digitale Afrique pilotée par la donnée, du budget test au scaling.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Google Ads Afrique Agence Google & Meta Ads | YesWeCange",
+                "og:url": "/expertise/google-ads-meta-ads-afrique",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/expertise/growth-performance-marketing-afrique": {
+        "fr": {
+            "lang": "fr",
+            "title": "Agence Growth & Performance Marketing en Afrique | YesWeCange",
+            "description": "Growth marketing orienté résultats pour entreprises en Afrique francophone : acquisition, tests rapides, canaux mobiles et WhatsApp. Audit gratuit.",
+            "canonical": "/expertise/growth-performance-marketing-afrique",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/growth-performance-marketing-afrique",
+                "en": "/expertise/growth-performance-marketing-afrique",
+                "x-default": "/expertise/growth-performance-marketing-afrique"
+            },
+            "h1": [
+                "Growth & Performance Marketing : une croissance mesurable, pas un plan figé"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence Growth & Performance Marketing en Afrique | YesWeCange",
+                "og:description": "Growth marketing orienté résultats pour entreprises en Afrique francophone : acquisition, tests rapides, canaux mobiles et WhatsApp. Audit gratuit.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence Growth & Performance Marketing en Afrique | YesWeCange",
+                "og:url": "/expertise/growth-performance-marketing-afrique",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Agence Growth & Performance Marketing en Afrique | YesWeCange",
+            "description": "Growth marketing orienté résultats pour entreprises en Afrique francophone : acquisition, tests rapides, canaux mobiles et WhatsApp. Audit gratuit.",
+            "canonical": "/expertise/growth-performance-marketing-afrique",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/growth-performance-marketing-afrique",
+                "en": "/expertise/growth-performance-marketing-afrique",
+                "x-default": "/expertise/growth-performance-marketing-afrique"
+            },
+            "h1": [
+                "Growth & Performance Marketing : une croissance mesurable, pas un plan figé"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence Growth & Performance Marketing en Afrique | YesWeCange",
+                "og:description": "Growth marketing orienté résultats pour entreprises en Afrique francophone : acquisition, tests rapides, canaux mobiles et WhatsApp. Audit gratuit.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence Growth & Performance Marketing en Afrique | YesWeCange",
+                "og:url": "/expertise/growth-performance-marketing-afrique",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/expertise/ia-marketing-automatisation": {
+        "fr": {
+            "lang": "fr",
+            "title": "Agence IA Marketing & Automatisation en Afrique | YesWeCange",
+            "description": "Marketing automation propulsé par l'IA : qualification de leads, contenu, reporting. Une agence qui applique l'IA à son propre référencement. Audit gratuit.",
+            "canonical": "/expertise/ia-marketing-automatisation",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/ia-marketing-automatisation",
+                "en": "/expertise/ia-marketing-automatisation",
+                "x-default": "/expertise/ia-marketing-automatisation"
+            },
+            "h1": [
+                "IA Marketing & Automatisation : gagner du temps sans perdre en personnalisation"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence IA Marketing & Automatisation en Afrique | YesWeCange",
+                "og:description": "Marketing automation propulsé par l'IA : qualification de leads, contenu, reporting. Une agence qui applique l'IA à son propre référencement. Audit gratuit.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence IA Marketing & Automatisation en Afrique | YesWeCange",
+                "og:url": "/expertise/ia-marketing-automatisation",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Agence IA Marketing & Automatisation en Afrique | YesWeCange",
+            "description": "Marketing automation propulsé par l'IA : qualification de leads, contenu, reporting. Une agence qui applique l'IA à son propre référencement. Audit gratuit.",
+            "canonical": "/expertise/ia-marketing-automatisation",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/ia-marketing-automatisation",
+                "en": "/expertise/ia-marketing-automatisation",
+                "x-default": "/expertise/ia-marketing-automatisation"
+            },
+            "h1": [
+                "IA Marketing & Automatisation : gagner du temps sans perdre en personnalisation"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence IA Marketing & Automatisation en Afrique | YesWeCange",
+                "og:description": "Marketing automation propulsé par l'IA : qualification de leads, contenu, reporting. Une agence qui applique l'IA à son propre référencement. Audit gratuit.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence IA Marketing & Automatisation en Afrique | YesWeCange",
+                "og:url": "/expertise/ia-marketing-automatisation",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/expertise/seo-geo-aeo": {
+        "fr": {
+            "lang": "fr",
+            "title": "Agence SEO, GEO & AEO en Afrique Francophone | YesWeCange",
+            "description": "Référencement Google et visibilité dans les IA génératives (ChatGPT, Claude, Perplexity). Audit technique complet et déploiement Schema.org.",
+            "canonical": "/expertise/seo-geo-aeo",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/seo-geo-aeo",
+                "en": "/expertise/seo-geo-aeo",
+                "x-default": "/expertise/seo-geo-aeo"
+            },
+            "h1": [
+                "SEO, GEO & AEO : être visible sur Google et cité par les IA génératives"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence SEO, GEO & AEO en Afrique Francophone | YesWeCange",
+                "og:description": "Référencement Google et visibilité dans les IA génératives (ChatGPT, Claude, Perplexity). Audit technique complet et déploiement Schema.org.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence SEO, GEO & AEO en Afrique Francophone | YesWeCange",
+                "og:url": "/expertise/seo-geo-aeo",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Agence SEO, GEO & AEO en Afrique Francophone | YesWeCange",
+            "description": "Référencement Google et visibilité dans les IA génératives (ChatGPT, Claude, Perplexity). Audit technique complet et déploiement Schema.org.",
+            "canonical": "/expertise/seo-geo-aeo",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/seo-geo-aeo",
+                "en": "/expertise/seo-geo-aeo",
+                "x-default": "/expertise/seo-geo-aeo"
+            },
+            "h1": [
+                "SEO, GEO & AEO : être visible sur Google et cité par les IA génératives"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Agence SEO, GEO & AEO en Afrique Francophone | YesWeCange",
+                "og:description": "Référencement Google et visibilité dans les IA génératives (ChatGPT, Claude, Perplexity). Audit technique complet et déploiement Schema.org.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Agence SEO, GEO & AEO en Afrique Francophone | YesWeCange",
+                "og:url": "/expertise/seo-geo-aeo",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/expertise/tracking-data-ga4-gtm": {
+        "fr": {
+            "lang": "fr",
+            "title": "Tracking, Data & GTM Server-Side en Afrique | YesWeCange",
+            "description": "Audit de tagging GTM/GA4, mise en place du tracking server-side : données plus fiables, conformité RGPD. Références : Winpart CI, La Clé des Châteaux.",
+            "canonical": "/expertise/tracking-data-ga4-gtm",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/tracking-data-ga4-gtm",
+                "en": "/expertise/tracking-data-ga4-gtm",
+                "x-default": "/expertise/tracking-data-ga4-gtm"
+            },
+            "h1": [
+                "Tracking & Data : mesurez ce qui se passe vraiment sur votre site"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Tracking, Data & GTM Server-Side en Afrique | YesWeCange",
+                "og:description": "Audit de tagging GTM/GA4, mise en place du tracking server-side : données plus fiables, conformité RGPD. Références : Winpart CI, La Clé des Châteaux.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Tracking, Data & GTM Server-Side en Afrique | YesWeCange",
+                "og:url": "/expertise/tracking-data-ga4-gtm",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Tracking, Data & GTM Server-Side en Afrique | YesWeCange",
+            "description": "Audit de tagging GTM/GA4, mise en place du tracking server-side : données plus fiables, conformité RGPD. Références : Winpart CI, La Clé des Châteaux.",
+            "canonical": "/expertise/tracking-data-ga4-gtm",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/tracking-data-ga4-gtm",
+                "en": "/expertise/tracking-data-ga4-gtm",
+                "x-default": "/expertise/tracking-data-ga4-gtm"
+            },
+            "h1": [
+                "Tracking & Data : mesurez ce qui se passe vraiment sur votre site"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Tracking, Data & GTM Server-Side en Afrique | YesWeCange",
+                "og:description": "Audit de tagging GTM/GA4, mise en place du tracking server-side : données plus fiables, conformité RGPD. Références : Winpart CI, La Clé des Châteaux.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Tracking, Data & GTM Server-Side en Afrique | YesWeCange",
+                "og:url": "/expertise/tracking-data-ga4-gtm",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/expertise/whatsapp-business-api": {
+        "fr": {
+            "lang": "fr",
+            "title": "WhatsApp Business API pour Entreprises en Afrique | YesWeCange",
+            "description": "Automatisez votre relation client sur WhatsApp : SAV, prise de commande, notifications. Mise en place de l'API WhatsApp Business en 2 à 4 semaines.",
+            "canonical": "/expertise/whatsapp-business-api",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/whatsapp-business-api",
+                "en": "/expertise/whatsapp-business-api",
+                "x-default": "/expertise/whatsapp-business-api"
+            },
+            "h1": [
+                "WhatsApp Business API : transformez votre canal de contact préféré en outil de vente"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "WhatsApp Business API pour Entreprises en Afrique | YesWeCange",
+                "og:description": "Automatisez votre relation client sur WhatsApp : SAV, prise de commande, notifications. Mise en place de l'API WhatsApp Business en 2 à 4 semaines.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "WhatsApp Business API pour Entreprises en Afrique | YesWeCange",
+                "og:url": "/expertise/whatsapp-business-api",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "WhatsApp Business API pour Entreprises en Afrique | YesWeCange",
+            "description": "Automatisez votre relation client sur WhatsApp : SAV, prise de commande, notifications. Mise en place de l'API WhatsApp Business en 2 à 4 semaines.",
+            "canonical": "/expertise/whatsapp-business-api",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/expertise/whatsapp-business-api",
+                "en": "/expertise/whatsapp-business-api",
+                "x-default": "/expertise/whatsapp-business-api"
+            },
+            "h1": [
+                "WhatsApp Business API : transformez votre canal de contact préféré en outil de vente"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "WhatsApp Business API pour Entreprises en Afrique | YesWeCange",
+                "og:description": "Automatisez votre relation client sur WhatsApp : SAV, prise de commande, notifications. Mise en place de l'API WhatsApp Business en 2 à 4 semaines.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "WhatsApp Business API pour Entreprises en Afrique | YesWeCange",
+                "og:url": "/expertise/whatsapp-business-api",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/faq": {
+        "fr": {
+            "lang": "fr",
+            "title": "FAQ — YesWeCange",
+            "description": "Tout ce qu'il faut savoir avant de démarrer un projet avec nous.",
+            "canonical": "/faq",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/faq",
+                "en": "/faq",
+                "x-default": "/faq"
+            },
+            "h1": [
+                "Questionsfréquentes"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "FAQ — YesWeCange",
+                "og:description": "Tout ce qu'il faut savoir avant de démarrer un projet avec nous.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "FAQ — YesWeCange",
+                "og:url": "/faq",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "FAQ — YesWeCange",
+            "description": "Everything you need to know before starting a project with us.",
+            "canonical": "/faq",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/faq",
+                "en": "/faq",
+                "x-default": "/faq"
+            },
+            "h1": [
+                "Frequently askedquestions"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "FAQ — YesWeCange",
+                "og:description": "Everything you need to know before starting a project with us.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "FAQ — YesWeCange",
+                "og:url": "/faq",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/mentions-legales": {
+        "fr": {
+            "lang": "fr",
+            "title": "Mentions légales — YesWeCange",
+            "description": "Mentions légales du site YesWeCange.",
+            "canonical": "/mentions-legales",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/mentions-legales",
+                "en": "/mentions-legales",
+                "x-default": "/mentions-legales"
+            },
+            "h1": [
+                "Mentions légales"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Mentions légales — YesWeCange",
+                "og:description": "Mentions légales du site YesWeCange.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Mentions légales — YesWeCange",
+                "og:url": "/mentions-legales",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Legal notice — YesWeCange",
+            "description": "Legal notice for the YesWeCange website.",
+            "canonical": "/mentions-legales",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/mentions-legales",
+                "en": "/mentions-legales",
+                "x-default": "/mentions-legales"
+            },
+            "h1": [
+                "Legal notice"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Legal notice — YesWeCange",
+                "og:description": "Legal notice for the YesWeCange website.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Legal notice — YesWeCange",
+                "og:url": "/mentions-legales",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/politique-de-confidentialite": {
+        "fr": {
+            "lang": "fr",
+            "title": "Politique de confidentialité — YesWeCange",
+            "description": "Politique de confidentialité et protection des données personnelles (RGPD) de YesWeCange.",
+            "canonical": "/politique-de-confidentialite",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/politique-de-confidentialite",
+                "en": "/politique-de-confidentialite",
+                "x-default": "/politique-de-confidentialite"
+            },
+            "h1": [
+                "Politique de confidentialité"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Politique de confidentialité — YesWeCange",
+                "og:description": "Politique de confidentialité et protection des données personnelles (RGPD) de YesWeCange.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Politique de confidentialité — YesWeCange",
+                "og:url": "/politique-de-confidentialite",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Privacy policy — YesWeCange",
+            "description": "YesWeCange privacy policy and personal data protection (GDPR).",
+            "canonical": "/politique-de-confidentialite",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/politique-de-confidentialite",
+                "en": "/politique-de-confidentialite",
+                "x-default": "/politique-de-confidentialite"
+            },
+            "h1": [
+                "Privacy policy"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Privacy policy — YesWeCange",
+                "og:description": "YesWeCange privacy policy and personal data protection (GDPR).",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Privacy policy — YesWeCange",
+                "og:url": "/politique-de-confidentialite",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/politique-de-cookies": {
+        "fr": {
+            "lang": "fr",
+            "title": "Politique de cookies — YesWeCange",
+            "description": "Politique de cookies du site YesWeCange : types de cookies, finalités et gestion du consentement.",
+            "canonical": "/politique-de-cookies",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/politique-de-cookies",
+                "en": "/politique-de-cookies",
+                "x-default": "/politique-de-cookies"
+            },
+            "h1": [
+                "Politique de cookies"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Politique de cookies — YesWeCange",
+                "og:description": "Politique de cookies du site YesWeCange : types de cookies, finalités et gestion du consentement.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Politique de cookies — YesWeCange",
+                "og:url": "/politique-de-cookies",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Cookie policy — YesWeCange",
+            "description": "YesWeCange cookie policy: cookie types, purposes and consent management.",
+            "canonical": "/politique-de-cookies",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/politique-de-cookies",
+                "en": "/politique-de-cookies",
+                "x-default": "/politique-de-cookies"
+            },
+            "h1": [
+                "Cookie policy"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Cookie policy — YesWeCange",
+                "og:description": "YesWeCange cookie policy: cookie types, purposes and consent management.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Cookie policy — YesWeCange",
+                "og:url": "/politique-de-cookies",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/realisations": {
+        "fr": {
+            "lang": "fr",
+            "title": "Réalisations — YesWeCange",
+            "description": "Des marques qui ont choisi de se démarquer. Aperçu de campagnes, plateformes conversationnelles et identités que nous avons déployées — en Europe et en Afrique.",
+            "canonical": "/realisations",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/realisations",
+                "en": "/realisations",
+                "x-default": "/realisations"
+            },
+            "h1": [
+                "On réalise tous vos projets avec passion."
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Réalisations — YesWeCange",
+                "og:description": "Des marques qui ont choisi de se démarquer. Aperçu de campagnes, plateformes conversationnelles et identités que nous avons déployées — en Europe et en Afrique.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Réalisations — YesWeCange",
+                "og:url": "/realisations",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Réalisations — YesWeCange",
+            "description": "Brands that chose to stand out. A look at the campaigns, conversational platforms and identities we have deployed — across Europe and Africa.",
+            "canonical": "/realisations",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/realisations",
+                "en": "/realisations",
+                "x-default": "/realisations"
+            },
+            "h1": [
+                "We bring all your projects to life, with passion."
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Réalisations — YesWeCange",
+                "og:description": "Brands that chose to stand out. A look at the campaigns, conversational platforms and identities we have deployed — across Europe and Africa.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Réalisations — YesWeCange",
+                "og:url": "/realisations",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/secteurs/assurance": {
+        "fr": {
+            "lang": "fr",
+            "title": "Marketing digital assurance en Afrique | YesWeCange",
+            "description": "YesWeCange accompagne les assureurs en Afrique francophone : acquisition leads assurance digital et stratégie contenu assurance pour installer la confiance.",
+            "canonical": "/secteurs/assurance",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/secteurs/assurance",
+                "en": "/secteurs/assurance",
+                "x-default": "/secteurs/assurance"
+            },
+            "h1": [
+                "Marketing digital pour le secteur de l'assurance en Afrique"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Marketing digital assurance en Afrique | YesWeCange",
+                "og:description": "YesWeCange accompagne les assureurs en Afrique francophone : acquisition leads assurance digital et stratégie contenu assurance pour installer la confiance.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Marketing digital assurance en Afrique | YesWeCange",
+                "og:url": "/secteurs/assurance",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Marketing digital assurance en Afrique | YesWeCange",
+            "description": "YesWeCange accompagne les assureurs en Afrique francophone : acquisition leads assurance digital et stratégie contenu assurance pour installer la confiance.",
+            "canonical": "/secteurs/assurance",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/secteurs/assurance",
+                "en": "/secteurs/assurance",
+                "x-default": "/secteurs/assurance"
+            },
+            "h1": [
+                "Marketing digital pour le secteur de l'assurance en Afrique"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Marketing digital assurance en Afrique | YesWeCange",
+                "og:description": "YesWeCange accompagne les assureurs en Afrique francophone : acquisition leads assurance digital et stratégie contenu assurance pour installer la confiance.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Marketing digital assurance en Afrique | YesWeCange",
+                "og:url": "/secteurs/assurance",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/secteurs/banque": {
+        "fr": {
+            "lang": "fr",
+            "title": "Marketing Digital pour le Secteur Bancaire en Afrique | YesWeCange",
+            "description": "Acquisition de clients bancaires en ligne, dans le respect des contraintes réglementaires du secteur. Stratégie digitale sur-mesure pour banques africaines.",
+            "canonical": "/secteurs/banque",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/secteurs/banque",
+                "en": "/secteurs/banque",
+                "x-default": "/secteurs/banque"
+            },
+            "h1": [
+                "Marketing digital pour le secteur bancaire : générer des leads qualifiés dans un cadre réglementé"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Marketing Digital pour le Secteur Bancaire en Afrique | YesWeCange",
+                "og:description": "Acquisition de clients bancaires en ligne, dans le respect des contraintes réglementaires du secteur. Stratégie digitale sur-mesure pour banques africaines.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Marketing Digital pour le Secteur Bancaire en Afrique | YesWeCange",
+                "og:url": "/secteurs/banque",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Marketing Digital pour le Secteur Bancaire en Afrique | YesWeCange",
+            "description": "Acquisition de clients bancaires en ligne, dans le respect des contraintes réglementaires du secteur. Stratégie digitale sur-mesure pour banques africaines.",
+            "canonical": "/secteurs/banque",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/secteurs/banque",
+                "en": "/secteurs/banque",
+                "x-default": "/secteurs/banque"
+            },
+            "h1": [
+                "Marketing digital pour le secteur bancaire : générer des leads qualifiés dans un cadre réglementé"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Marketing Digital pour le Secteur Bancaire en Afrique | YesWeCange",
+                "og:description": "Acquisition de clients bancaires en ligne, dans le respect des contraintes réglementaires du secteur. Stratégie digitale sur-mesure pour banques africaines.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Marketing Digital pour le Secteur Bancaire en Afrique | YesWeCange",
+                "og:url": "/secteurs/banque",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/secteurs/fintech": {
+        "fr": {
+            "lang": "fr",
+            "title": "Marketing Digital pour le Secteur Fintech en Afrique | YesWeCange",
+            "description": "Mobile money, néobanques, paiement digital : stratégies marketing pour capter et rassurer les utilisateurs fintech en Afrique francophone.",
+            "canonical": "/secteurs/fintech",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/secteurs/fintech",
+                "en": "/secteurs/fintech",
+                "x-default": "/secteurs/fintech"
+            },
+            "h1": [
+                "Marketing digital pour la fintech : capter des utilisateurs sur un marché encore jeune"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Marketing Digital pour le Secteur Fintech en Afrique | YesWeCange",
+                "og:description": "Mobile money, néobanques, paiement digital : stratégies marketing pour capter et rassurer les utilisateurs fintech en Afrique francophone.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Marketing Digital pour le Secteur Fintech en Afrique | YesWeCange",
+                "og:url": "/secteurs/fintech",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Marketing Digital pour le Secteur Fintech en Afrique | YesWeCange",
+            "description": "Mobile money, néobanques, paiement digital : stratégies marketing pour capter et rassurer les utilisateurs fintech en Afrique francophone.",
+            "canonical": "/secteurs/fintech",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/secteurs/fintech",
+                "en": "/secteurs/fintech",
+                "x-default": "/secteurs/fintech"
+            },
+            "h1": [
+                "Marketing digital pour la fintech : capter des utilisateurs sur un marché encore jeune"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Marketing Digital pour le Secteur Fintech en Afrique | YesWeCange",
+                "og:description": "Mobile money, néobanques, paiement digital : stratégies marketing pour capter et rassurer les utilisateurs fintech en Afrique francophone.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Marketing Digital pour le Secteur Fintech en Afrique | YesWeCange",
+                "og:url": "/secteurs/fintech",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/secteurs/telecom": {
+        "fr": {
+            "lang": "fr",
+            "title": "Marketing digital télécom en Afrique | YesWeCange",
+            "description": "YesWeCange accompagne les opérateurs télécom en Afrique : publicité digitale opérateur télécom, SEO produit et acquisition d'abonnés mobile.",
+            "canonical": "/secteurs/telecom",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/secteurs/telecom",
+                "en": "/secteurs/telecom",
+                "x-default": "/secteurs/telecom"
+            },
+            "h1": [
+                "Marketing digital pour le secteur télécom en Afrique"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Marketing digital télécom en Afrique | YesWeCange",
+                "og:description": "YesWeCange accompagne les opérateurs télécom en Afrique : publicité digitale opérateur télécom, SEO produit et acquisition d'abonnés mobile.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Marketing digital télécom en Afrique | YesWeCange",
+                "og:url": "/secteurs/telecom",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Marketing digital télécom en Afrique | YesWeCange",
+            "description": "YesWeCange accompagne les opérateurs télécom en Afrique : publicité digitale opérateur télécom, SEO produit et acquisition d'abonnés mobile.",
+            "canonical": "/secteurs/telecom",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/secteurs/telecom",
+                "en": "/secteurs/telecom",
+                "x-default": "/secteurs/telecom"
+            },
+            "h1": [
+                "Marketing digital pour le secteur télécom en Afrique"
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Marketing digital télécom en Afrique | YesWeCange",
+                "og:description": "YesWeCange accompagne les opérateurs télécom en Afrique : publicité digitale opérateur télécom, SEO produit et acquisition d'abonnés mobile.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Marketing digital télécom en Afrique | YesWeCange",
+                "og:url": "/secteurs/telecom",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                "Service",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    },
+    "/services": {
+        "fr": {
+            "lang": "fr",
+            "title": "Nos Services — Stratégie, Publicité, Data & IA | YesWeCange",
+            "description": "10 services pour une stratégie digitale complète : growth marketing, publicité, WhatsApp Business, tracking, SEO/IA search... Devis personnalisé.",
+            "canonical": "/services",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/services",
+                "en": "/services",
+                "x-default": "/services"
+            },
+            "h1": [
+                "Nos services : une agence 360° pour toute votre stratégie digitale."
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Nos Services — Stratégie, Publicité, Data & IA | YesWeCange",
+                "og:description": "10 services pour une stratégie digitale complète : growth marketing, publicité, WhatsApp Business, tracking, SEO/IA search... Devis personnalisé.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Nos Services — Stratégie, Publicité, Data & IA | YesWeCange",
+                "og:url": "/services",
+                "og:locale": "fr_FR",
+                "og:locale:alternate": "en_US"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                [
+                    "CollectionPage",
+                    "ItemList"
+                ],
+                "ItemList",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        },
+        "en": {
+            "lang": "en",
+            "title": "Nos Services — Stratégie, Publicité, Data & IA | YesWeCange",
+            "description": "10 services pour une stratégie digitale complète : growth marketing, publicité, WhatsApp Business, tracking, SEO/IA search... Devis personnalisé.",
+            "canonical": "/services",
+            "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+            "hreflang": {
+                "fr": "/services",
+                "en": "/services",
+                "x-default": "/services"
+            },
+            "h1": [
+                "Our services: a 360° agency for your entire digital strategy."
+            ],
+            "open_graph": {
+                "og:type": "website",
+                "og:site_name": "YesWeCange",
+                "og:title": "Nos Services — Stratégie, Publicité, Data & IA | YesWeCange",
+                "og:description": "10 services pour une stratégie digitale complète : growth marketing, publicité, WhatsApp Business, tracking, SEO/IA search... Devis personnalisé.",
+                "og:image": "/images/og-cover.jpg",
+                "og:image:width": "1200",
+                "og:image:height": "630",
+                "og:image:alt": "Nos Services — Stratégie, Publicité, Data & IA | YesWeCange",
+                "og:url": "/services",
+                "og:locale": "en_US",
+                "og:locale:alternate": "fr_FR"
+            },
+            "structured_data": [
+                "Organization",
+                "WebSite",
+                [
+                    "CollectionPage",
+                    "ItemList"
+                ],
+                "ItemList",
+                "FAQPage",
+                "BreadcrumbList"
+            ]
+        }
+    }
+}

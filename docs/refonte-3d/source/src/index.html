@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>YesWeCange, agence digitale en Afrique francophone</title>
+<meta name="description" content="L’agence digitale qui fait grandir votre entreprise en Afrique francophone : publicité, site web, réseaux sociaux et chatbots.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<style>/*CSS*/</style>
+</head>
+<body>
+<!-- L'entrée se prépare avant le premier affichage : pas de flash de la page, et une sécurité si la 3D ne démarre pas -->
+<script>(function(r){if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&scrollY<50){r.classList.add('intro');setTimeout(function(){if(!r.classList.contains('joue'))r.classList.remove('intro')},9000)}})(document.documentElement)</script>
+<div id="chargement" aria-hidden="true">{{marque}}</div>
+<button type="button" id="passer">Passer</button>
+<canvas id="scene" aria-hidden="true"></canvas>
+<header>
+<a href="#accueil" class="logo" aria-label="YesWeCange, accueil">{{logo}}</a>
+<nav aria-label="Menu principal" id="navigation"><a href="#accueil">Accueil</a><a href="#services">Services</a><a href="#certifications">Certifications</a><a href="#blog">Blog</a><a href="#a-propos">À propos</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><div class="reseaux-menu">{{reseaux}}</div></nav>
+<a href="#contact" class="fort">Audit gratuit</a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="navigation">Menu</button>
+</header>
+<main>
+<section id="accueil" class="scene"><div class="colle"><div class="texte">
+<h1>L’agence digitale qui fait grandir votre entreprise en Afrique francophone</h1>
+<p>Stratégie, publicité, data, contenu et technique : montez avec nous, on vous montre la route.</p>
+<div class="actions"><a class="bouton" href="#contact">Lancer mon projet</a><a class="bouton creux" href="#chatbot">Voir la plateforme chatbot</a></div>
+</div></div></section>
+
+<section id="agence" class="scene"><div class="colle"><div class="texte">
+<h2>Une agence 360°, pensée pour les réalités du marché africain</h2>
+<p>Publicité, site web et réseaux sociaux sous un même toit. Une campagne se décline sur tous les réseaux, du premier visuel au suivi des résultats.</p>
+<ul class="reseaux-noms"><li>Facebook</li><li>Instagram</li><li>TikTok</li><li>YouTube</li><li>LinkedIn</li><li>Google</li><li>X</li><li>Snapchat</li></ul>
+<a class="bouton" href="#contact">Lancer mon projet</a>
+</div></div></section>
+
+<section id="services" class="scene"><div class="colle">
+<h2>Un partenaire unique pour votre stratégie d’acquisition et de rétention client</h2>
+<ul class="etapes services">
+<li><img class="photo" data-tex="strategie" src="{{strategie.webp}}" alt="Un doigt montre un point sur une carte dépliée" loading="eager"><h3>Stratégie omnicanale</h3><p>Positionnement, message, audiences et plan d’action, alignés sur vos objectifs business.</p></li>
+<li data-titre="Production de kits"><img class="photo" data-tex="equipe" src="{{equipe.webp}}" alt="Une équipe discute autour d’un grand bureau" loading="eager"><h3>Production de kits globale</h3><p>Des contenus déclinés sur tous les canaux, des communautés animées, des campagnes orchestrées.</p></li>
+<li><img class="photo" data-tex="data" src="{{data.webp}}" alt="Un graphique en barres qui progresse" loading="eager"><h3>Datamining &amp; analytics</h3><p>Growth hacking, analyse de données et pilotage par la performance.</p></li>
+<li><img class="photo" data-tex="campagne" src="{{campagne.webp}}" alt="Une femme souriante aux longues tresses, sur fond bleu" loading="eager"><h3>Publicité mobile</h3><p>Google Ads et Social Ads : votre marque visible au bon moment, sur le bon écran.</p></li>
+<li><img class="photo" data-tex="video" src="{{video.webp}}" alt="Une main filme une réunion avec un téléphone sur trépied" loading="eager"><h3>Vidéo</h3><p>Captation, production, animation 2D et 3D, animatique, motion design.</p></li>
+<li data-titre="SEO &amp; IA search"><img class="photo" data-tex="seo" src="{{seo.webp}}" alt="Une page de recherche où votre entreprise arrive en premier" loading="eager"><h3>Référencement SEO &amp; IA search</h3><p>Vos clients vous trouvent sur Google et dans les réponses des IA.</p></li>
+<li><img class="photo" data-tex="ia" src="{{ia.webp}}" alt="Un visage éclairé en bleu dans la nuit" loading="eager"><h3>Digitalisation IA &amp; process</h3><p>Vos conversations automatisées 24/7, vos leads qualifiés, votre support soulagé.</p></li>
+<li><img class="photo" data-tex="code" src="{{code.webp}}" alt="Du code affiché sur un écran sombre" loading="eager"><h3>Développement IT</h3><p>Sites et applications sur mesure, pensés pour la performance et l’expérience utilisateur.</p></li>
+<li><img class="photo" data-tex="tableau" src="{{tableau.webp}}" alt="Un tableau de bord avec un anneau, une courbe et des barres" loading="eager"><h3>Data analytics</h3><p>Social listening, KPI et reporting : vos données deviennent des décisions.</p></li>
+<li><img class="photo" data-tex="repondre" src="{{repondre.webp}}" alt="Un homme rit franchement devant un mur blanc" loading="eager"><h3>Chatbot WhatsApp</h3><p>WhatsApp, assistant web et Messenger répondent à vos clients, jour et nuit.</p></li>
+<li><img class="photo" data-tex="branding" src="{{branding.webp}}" alt="Un nuancier de couleurs ouvert en éventail" loading="eager"><h3>Branding</h3><p>Identité visuelle, direction artistique, print : une marque cohérente sur tous les supports.</p></li>
+<li><img class="photo" data-tex="formation" src="{{formation.webp}}" alt="Une équipe travaille sur ordinateur autour d’une table" loading="eager"><h3>Formation</h3><p>Des ateliers sur mesure pour rendre vos équipes autonomes dans le digital.</p></li>
+</ul></div></section>
+
+<section id="methode" class="scene"><div class="colle"><div class="texte">
+<h2>La route, étape par étape</h2>
+<ul class="etapes grandes">
+<li><h3>Écoute &amp; diagnostic</h3><p>Votre marché, vos objectifs, vos contraintes.</p></li>
+<li><h3>Stratégie sur-mesure</h3><p>La direction, les canaux et les indicateurs de succès.</p></li>
+<li><h3>Production &amp; déploiement</h3><p>Les contenus, les campagnes et les bots sont livrés.</p></li>
+<li><h3>Mesure &amp; optimisation</h3><p>On analyse, on ajuste, on renforce ce qui marche.</p></li>
+</ul>
+</div></div></section>
+
+<section id="chatbot" class="scene"><div class="colle"><div class="texte">
+<h2>Il est 23 h 42. Un client vous écrit.</h2>
+<p>Votre boutique est fermée, votre assistant répond. Il renseigne, il qualifie la demande, et votre équipe reprend la main le matin.</p>
+<p class="note">Exemple de conversation.</p>
+<a class="bouton" href="#contact" data-projet="Chatbots &amp; WhatsApp">Créer mon assistant</a>
+</div></div></section>
+
+<section id="canaux" class="scene"><div class="colle"><div class="texte droite">
+<h2>Une conversation, six canaux, zéro pause.</h2>
+<ul class="etapes ">
+<li><h3>Chaîne WhatsApp</h3><p>Vos nouveautés arrivent directement chez ceux qui vous suivent.</p></li>
+<li><h3>Assistant web</h3><p>Chaque visiteur de votre site est accueilli et orienté.</p></li>
+<li><h3>Messenger</h3><p>Les messages de votre page Facebook trouvent une réponse.</p></li>
+<li><h3>Call &amp; SMS Bot</h3><p>Vous touchez aussi les clients qui n’ont pas internet.</p></li>
+<li><h3>Data Mining</h3><p>Ce que vos clients demandent alimente vos données.</p></li>
+<li><h3>Gamification</h3><p>Des jeux concours qui donnent envie de revenir.</p></li>
+</ul>
+</div></div></section>
+
+<section id="agences" class="scene"><div class="colle"><div class="texte droite">
+<h2>Deux agences, une seule ambition</h2>
+<p><strong>Abidjan</strong>, Cocody, II Plateaux Vallons.<br><strong>Paris</strong>, Neuilly-sur-Seine.</p>
+<p>Et une présence à Dakar et à Kinshasa. La rigueur du marketing européen, l’énergie des marchés africains.</p>
+<a class="bouton" href="#contact">Discuter de mon projet</a>
+</div></div></section>
+
+<section id="chiffres" class="scene"><div class="colle"><div class="texte">
+<h2>Des marques qui ont choisi de se démarquer</h2>
+<ul class="etapes grandes">
+<li data-nombre="+120"><h3>+120 projets livrés</h3><p>Des marques accompagnées en Afrique et en Europe.</p></li>
+<li data-nombre="2"><h3>2 continents</h3><p>Une seule équipe, entre Abidjan et Paris.</p></li>
+<li data-nombre="94 %"><h3>94 % de clients fidèles</h3><p>Ils ne repartent pas ailleurs.</p></li>
+<li data-nombre="6"><h3>6 canaux</h3><p>Une seule conversation avec vos clients.</p></li>
+</ul>
+</div></div></section>
+
+<section id="certifications" class="scene"><div class="colle"><div class="texte">
+<h2>Une expertise vérifiable.</h2>
+<ul class="etapes grandes">
+<li data-icone="facebook"><h3>Facebook Marketing Partner</h3><p>Vos campagnes Facebook et Instagram entre des mains reconnues.</p></li>
+<li data-icone="google"><h3>Google Partner Premier</h3><p>Vos annonces Google suivies par un partenaire certifié.</p></li>
+<li data-icone="tiktok"><h3>TikTok Marketing</h3><p>Votre marque à l’aise dans les formats courts.</p></li>
+<li data-icone="FDFP"><h3>FDFP</h3><p>Des formations pour vos équipes, dans un cadre reconnu.</p></li>
+</ul>
+</div></div></section>
+
+<section id="a-propos" class="scene"><div class="colle"><div class="texte">
+<h2>On ne vend pas du consensus. On vend la différence.</h2>
+<ul class="etapes grandes">
+<li><h3>Ne suivez pas le troupeau.</h3><p>La ressemblance tue les marques. Notre travail commence là où s’arrête le consensus.</p></li>
+<li><h3>Ailleurs</h3><p>Un nouveau chef de projet à chaque renouvellement, une marque à réexpliquer, le silence entre deux missions.</p></li>
+<li><h3>YesWeCange</h3><p>La même équipe, qui connaît votre marque, et qui reste en contact même sans mission en cours.</p></li>
+</ul>
+</div></div></section>
+
+<div id="suite">
+<section id="valeurs" class="bloc"><h2>Six lignes qu’on ne franchit jamais</h2>
+<ul class="lignes"><li><h3>Excellence</h3><p>Des produits digitaux de qualité, du design à la technique et aux contenus.</p></li><li><h3>Adaptation culturelle et locale</h3><p>Des contenus ajustés à la culture et au marché de chaque client.</p></li><li><h3>Création d’emplois locaux</h3><p>Nos projets créent du travail là où nous sommes.</p></li><li><h3>Esprit d’entreprise positif</h3><p>Une équipe dynamique, humaine et motivante.</p></li><li><h3>Innovation stratégique et technologique</h3><p>La stratégie et la technologie avancent ensemble.</p></li><li><h3>Accompagnement personnalisé</h3><p>Un suivi avant, pendant et après chaque projet.</p></li></ul></section>
+
+<section id="realisations" class="bloc large"><h2>On réalise tous vos projets avec passion.</h2>
+<ul class="defile" tabindex="0" aria-label="Réalisations, liste à faire défiler">
+<li><div class="visuel">{{icone:whatsapp}}</div><p class="genre">Chatbots</p><h3>Chaîne WhatsApp</h3><p>Diffusion de masse et relation 1:1</p></li>
+<li><div class="visuel">{{icone:world}}</div><p class="genre">Communication</p><h3>Communication digitale</h3><p>Contenus et stratégie 360°</p></li>
+<li><div class="visuel">{{icone:messenger}}</div><p class="genre">Chatbots</p><h3>Chatbot Messenger</h3><p>Engagement automatisé 24/7</p></li>
+<li><div class="visuel">{{icone:google}}</div><p class="genre">Publicité</p><h3>Publicité en ligne</h3><p>Acquisition et ROI mesurable</p></li>
+<li><div class="visuel">{{icone:spirale}}</div><p class="genre">Branding</p><h3>Identité de marque</h3><p>Logo, charte et direction artistique</p></li>
+<li><div class="visuel">{{icone:instagram}}</div><p class="genre">Social media</p><h3>Campagne social media</h3><p>Community management et influence</p></li>
+<li><div class="visuel">{{icone:chart-pie}}</div><p class="genre">Chatbots</p><h3>Data Mining</h3><p>Audiences ciblées et leads qualifiés</p></li>
+<li><div class="visuel">{{icone:phone}}</div><p class="genre">Communication</p><h3>Refonte de site</h3><p>UX/UI et développement</p></li>
+<li><div class="visuel">{{icone:device-gamepad-2}}</div><p class="genre">Social media</p><h3>Gamification</h3><p>Jeux concours et engagement</p></li>
+</ul></section>
+
+<section id="temoignages" class="bloc"><h2>Ils ont osé se démarquer</h2>
+<ul class="avis"><li><p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p><p>Le chatbot WhatsApp qualifie les leads en continu. Son équipe ne rate plus aucune demande.</p><p><strong>Awa K.</strong><br>Directrice marketing, retail</p></li><li><p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p><p>Une agence qui comprend l’Europe et l’Afrique, avec des campagnes cohérentes sur les deux marchés.</p><p><strong>Julien M.</strong><br>CEO, startup SaaS</p></li><li><p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p><p>Du branding à la data, un pilotage par les résultats : +38 % de leads qualifiés en un trimestre.</p><p><strong>Fatou D.</strong><br>Responsable digital, PME</p></li></ul></section>
+
+<section id="blog" class="bloc"><h2>Nos derniers articles</h2>
+<a class="article" href="https://yeswecange.com/blog/image-ia-libre-de-droit-ce-que-dit-la-loi" target="_blank" rel="noopener"><img src="{{ia.webp}}" alt=""><span><small>8 août 2026</small><strong>L’image est artificielle. Le risque juridique, lui, est bien réel.</strong><span>Une image générée par IA n’est pas automatiquement libre de droits : licences, droit d’auteur, transparence.</span><b>Lire l’article</b></span></a></section>
+
+<section id="faq" class="bloc"><h2>Questions fréquentes</h2>
+<div class="questions"><details><summary>Quels services proposez-vous ?</summary><p>La stratégie, la communication sur les réseaux sociaux, le data mining, les chatbots WhatsApp et web, le SEO/SEA, le branding et la formation. Nous gérons une stratégie digitale complète ou un projet isolé.</p></details><details><summary>Combien coûte un projet ?</summary><p>Chaque projet est différent. Après un échange découverte gratuit, vous recevez un devis sur mesure. Nous répondons sous 24 h.</p></details><details><summary>Quels sont les délais ?</summary><p>Un chatbot se lance en 2 à 3 semaines. Un branding ou un site complet demande en général 4 à 10 semaines. Le planning détaillé figure dans le devis.</p></details><details><summary>Travaillez-vous à distance ?</summary><p>Oui. Nos équipes sont à Paris et à Abidjan, et nous travaillons avec des clients en Europe, en Afrique et ailleurs, à distance ou sur site si besoin.</p></details><details><summary>C’est quoi, la plateforme chatbot YesWeCange ?</summary><p>Une plateforme conversationnelle qui automatise votre relation client sur six canaux, qualifie vos prospects en continu et alimente vos données.</p></details><details><summary>Comment démarre-t-on ?</summary><p>Envoyez votre projet avec le formulaire. Nous planifions un échange, nous précisons vos besoins, puis vous recevez une proposition sur mesure.</p></details></div></section>
+
+<section id="contact" class="bloc"><div class="panneau">
+<div class="infos">
+<h2>Discutons de votre projet.</h2>
+<p>Audit et devis gratuits, réponse sous 24 h. Du lundi au samedi, de 9 h à 18 h.</p>
+<a class="bouton" {{lien:whatsapp}}>{{icone:whatsapp}}Écrire sur WhatsApp</a>
+<p><strong>Abidjan</strong><br>Cocody, II Plateaux Vallons, rue des Jardins<br><a href="tel:+2250747679948">+225 07 47 67 99 48</a> <a href="https://www.google.com/maps/search/?api=1&amp;query=Cocody+II+Plateaux+Vallons+Rue+des+Jardins+Abidjan" target="_blank" rel="noopener">Voir le plan</a></p>
+<p><strong>Paris</strong><br>176 avenue Charles de Gaulle, 92200 Neuilly-sur-Seine<br><a href="tel:+33171040721">+33 1 71 04 07 21</a> <a href="https://www.google.com/maps/search/?api=1&amp;query=176+avenue+Charles+de+Gaulle+92200+Neuilly-sur-Seine" target="_blank" rel="noopener">Voir le plan</a></p>
+<p><a href="mailto:contact@yeswecange.com">contact@yeswecange.com</a></p>
+</div>
+<div class="saisie">
+<form id="formulaire" novalidate>
+<div class="champs">
+<label>Nom complet<input type="text" name="nom" autocomplete="name" maxlength="80"></label>
+<label>Adresse email<input type="email" name="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="vous@entreprise.ci"></label>
+<label>Téléphone (facultatif)<input type="tel" name="tel" autocomplete="tel" maxlength="20" placeholder="Avec l’indicatif du pays"></label>
+<label>Entreprise (facultatif)<input type="text" name="entreprise" autocomplete="organization" maxlength="100"></label>
+</div>
+<label>Service (facultatif)<select name="service" id="service"><option value="">Je ne sais pas encore</option><option>Stratégie digitale</option><option>Social Media &amp; Communication</option><option>Chatbots &amp; WhatsApp</option><option>Référencement SEO</option><option>Branding</option><option>Formation</option><option>Autre</option></select></label>
+<label>Votre message<textarea name="projet" rows="4" maxlength="1500" placeholder="Votre activité, votre objectif, votre délai"></textarea></label>
+<label class="accord"><input type="checkbox" name="accord"><span>J’accepte que mes données servent à traiter ma demande. <a href="https://yeswecange.com/politique-de-confidentialite" target="_blank" rel="noopener">Politique de confidentialité</a></span></label>
+<p role="alert" id="erreur" hidden></p>
+<button type="submit" class="bouton">Envoyer ma demande</button>
+</form>
+<div role="status" id="merci" tabindex="-1" hidden>
+<h3>Demande envoyée</h3>
+<p>Exemple de confirmation : sur cette maquette, aucune donnée n’est envoyée.</p>
+<button type="button" class="bouton" id="recommencer">Faire une autre demande</button>
+</div>
+</div>
+</div></section>
+</div>
+
+<section id="fin"><div>
+<h2>Prêt à vous démarquer ?</h2>
+<a class="bouton" href="#contact">Démarrer un projet</a>
+{{reseaux}}
+<p>Agence Growth, AI, Data.</p>
+<nav class="legal" aria-label="Informations légales"><a href="https://yeswecange.com/mentions-legales" target="_blank" rel="noopener">Mentions légales</a><a href="https://yeswecange.com/politique-de-confidentialite" target="_blank" rel="noopener">Confidentialité</a><a href="https://yeswecange.com/conditions-generales" target="_blank" rel="noopener">CGV</a><a href="https://yeswecange.com/politique-de-cookies" target="_blank" rel="noopener">Cookies</a></nav>
+<p class="petit">© YesWeCange, tous droits réservés. Voiture 3D : Car Concept, Eric Chadwick et DGG, <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener">CC BY 4.0</a>, modifiée.</p>
+</div></section>
+</main>
+<!-- Images propres au décor 3D : à ne pas relier aux photos de services -->
+<div hidden><img data-tex="decor-campagne" src="{{campagne.webp}}" alt=""><img data-tex="decor-client" src="{{repondre.webp}}" alt=""></div>
+<!--VOITURE-->
+<script type="module">/*JS*/</script>
+</body>
+</html>
