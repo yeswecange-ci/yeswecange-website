@@ -5,6 +5,7 @@
 */
 return [
 
+    'voir_3d' => 'View in 3D',
     'passer' => 'Skip',
     'contenu' => 'Skip to content',
     'menu_principal' => 'Main menu',

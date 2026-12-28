@@ -153,5 +153,8 @@
 </a>
 
 @include('partials.cookie-banner')
+@if ($habillage)
+@include('partials.prechargement')
+@endif
 </body>
 </html>
