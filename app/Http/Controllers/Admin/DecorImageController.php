@@ -19,6 +19,8 @@ class DecorImageController extends Controller
 
     public function update(Request $request, string $cle): RedirectResponse
     {
+        abort_unless(isset(DecorImage::EMPLACEMENTS[$cle]), 404);
+
         $request->validateWithBag($cle, ['image' => ['required', ...ImageAutorisee::regles()]]);
 
         $ancienne = DecorImage::firstWhere('cle', $cle)?->image;

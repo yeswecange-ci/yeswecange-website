@@ -9,7 +9,6 @@ use App\Http\Controllers\PageController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\SeoController;
 use App\Http\Controllers\StrategicPageController;
-use App\Models\DecorImage;
 use App\Models\LegalPage;
 use Illuminate\Support\Facades\Route;
 
@@ -118,8 +117,8 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'admin'])->group(fun
     Route::resource('articles', Admin\ArticleController::class)->except('show');
 
     Route::get('decor-images', [Admin\DecorImageController::class, 'index'])->name('decor-images.index');
-    Route::put('decor-images/{cle}', [Admin\DecorImageController::class, 'update'])->whereIn('cle', array_keys(DecorImage::EMPLACEMENTS))->name('decor-images.update');
-    Route::delete('decor-images/{cle}', [Admin\DecorImageController::class, 'destroy'])->whereIn('cle', array_keys(DecorImage::EMPLACEMENTS))->name('decor-images.destroy');
+    Route::put('decor-images/{cle}', [Admin\DecorImageController::class, 'update'])->name('decor-images.update');
+    Route::delete('decor-images/{cle}', [Admin\DecorImageController::class, 'destroy'])->name('decor-images.destroy');
 
     Route::get('site-texts/{group}', [Admin\SiteTextController::class, 'edit'])->name('site-texts.edit');
     Route::put('site-texts/{group}', [Admin\SiteTextController::class, 'update'])->name('site-texts.update');
