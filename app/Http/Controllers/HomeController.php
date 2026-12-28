@@ -9,12 +9,18 @@ use App\Models\SiteText;
 use App\Models\Stat;
 use App\Models\Testimonial;
 use App\Models\TrustChip;
+use App\Support\Accueil3d;
 use Illuminate\View\View;
 
 class HomeController extends Controller
 {
     public function index(): View
     {
+        // Contenu insuffisant pour la scène = ancien accueil, même si l'interrupteur est allumé
+        if (config('site.accueil_3d') && $donnees = Accueil3d::donnees()) {
+            return view('accueil3d.index', $donnees);
+        }
+
         return view('welcome', [
             'trustChips' => TrustChip::orderBy('order_column')->get(),
             'stats' => Stat::orderBy('order_column')->get(),
