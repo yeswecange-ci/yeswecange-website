@@ -23,6 +23,7 @@
   function decide(value) {
     try { localStorage.setItem(KEY, value); } catch (e) {}
     banner.classList.add('hidden');
+    if (value === 'accepted' && window.ywcLoadAnalytics) window.ywcLoadAnalytics();
   }
   banner.querySelector('[data-cookie-accept]').addEventListener('click', function () { decide('accepted'); });
   banner.querySelector('[data-cookie-reject]').addEventListener('click', function () { decide('rejected'); });
